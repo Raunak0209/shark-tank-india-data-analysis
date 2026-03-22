@@ -1,0 +1,635 @@
+Season Number,Startup Name,Episode Number,Pitch Number,Industry,Number of Presenters,Male Presenters,Female Presenters,Couple Presenters,Pitchers Average Age,Pitchers City,Pitchers State,Yearly Revenue,Monthly Sales,Gross Margin,Net Margin,SKUs,Original Ask Amount,Original Offered Equity,Valuation Requested,Received Offer,Accepted Offer,Total Deal Amount,Total Deal Equity,Total Deal Debt,Debt Interest,Deal Valuation,Number of Sharks in Deal,Namita Investment Amount,Namita Investment Equity,Namita Debt Amount,Vineeta Investment Amount,Vineeta Investment Equity,Vineeta Debt Amount,Anupam Investment Amount,Anupam Investment Equity,Anupam Debt Amount,Aman Investment Amount,Aman Investment Equity,Aman Debt Amount,Peyush Investment Amount,Peyush Investment Equity,Peyush Debt Amount,Ritesh Investment Amount,Ritesh Investment Equity,Ritesh Debt Amount,Amit Investment Amount,Amit Investment Equity,Amit Debt Amount,Guest Investment Amount,Guest Investment Equity,Guest Debt Amount,Namita Present,Vineeta Present,Anupam Present,Aman Present,Peyush Present,Ritesh Present,Amit Present,Funding Gap,Got Funded,Founder Gender Type
+1,BluePineFoods,1,1,Food and Beverage,3,2.0,1.0,0,Middle,Delhi,Delhi,95.0,8.0,,,,50.0,5.0,1000.0,1,1.0,75.0,16.0,,,469.0,3.0,,,,25.0,5.33,,,,,25.0,5.33,,,,,,,,,,,25.0,5.33,,1.0,1.0,1.0,1.0,,,,-25.0,1,Mixed Team
+1,BoozScooters,1,2,Vehicles/Electrical Vehicles,1,1.0,0.0,0,Young,Ahmedabad,Gujarat,4.0,0.4,,,,40.0,15.0,267.0,1,1.0,40.0,50.0,,,80.0,2.0,,,,20.0,25.0,,,,,,,,,,,,,,,,,20.0,25.0,,1.0,1.0,1.0,1.0,,,,0.0,1,Male Only
+1,HeartUpMySleeves,1,3,Beauty/Fashion,1,0.0,1.0,0,Young,Delhi,Delhi,,2.0,,,,25.0,10.0,250.0,1,1.0,25.0,30.0,,,83.0,2.0,,,,12.5,15.0,,12.5,15.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Female Only
+1,TagzFoods,2,4,Food and Beverage,2,2.0,0.0,0,Middle,Bangalore,Karnataka,700.0,,48.0,,,70.0,1.0,7000.0,1,1.0,70.0,2.75,,,2545.0,1.0,,,,,,,,,,,,,,,,,,,,,,70.0,2.75,,1.0,1.0,1.0,1.0,,,,0.0,1,Male Only
+1,HeadAndHeart,2,5,Children/Education,4,1.0,3.0,1,Middle,Patiala,Punjab,30.0,,,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,50.0,0,Mixed Team
+1,Agritourism,2,6,Agriculture,2,1.0,1.0,1,Middle,Baramati,Maharashtra,79.0,,,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,50.0,0,Mixed Team
+1,qZenseLabs,3,7,Food and Beverage,2,0.0,2.0,0,Middle,"Delhi,Mohali","Delhi,Punjab",25.0,15.0,,,,100.0,0.25,40000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,100.0,1,Female Only
+1,Peeschute,3,8,Beauty/Fashion,1,1.0,0.0,0,Young,Jalna,Maharashtra,100.0,,,,2.0,75.0,4.0,1875.0,1,1.0,75.0,6.0,,,1250.0,1.0,,,,,,,,,,75.0,6.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Male Only
+1,NOCD,3,9,Food and Beverage,2,2.0,0.0,0,Middle,Bangalore,Karnataka,,20.0,,,,50.0,2.0,2500.0,1,1.0,20.0,15.0,30.0,,133.0,1.0,,,,20.0,15.0,30.0,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,30.0,1,Male Only
+1,CosIQ,4,10,Beauty/Fashion,2,1.0,1.0,1,Middle,Delhi,Delhi,0.0,4.0,75.0,20.0,8.0,50.0,7.5,667.0,1,1.0,50.0,25.0,,,200.0,2.0,,,,25.0,12.5,,25.0,12.5,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Mixed Team
+1,JhaJiAchaar,4,11,Food and Beverage,2,0.0,2.0,0,Old,Darbhanga,Bihar,,5.0,18.0,,,50.0,10.0,500.0,1,1.0,56.6,5.62,,,1007.0,2.0,28.3,2.81,,28.3,2.81,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,-6.600000000000001,1,Female Only
+1,Bummer,4,12,Beauty/Fashion,1,1.0,0.0,0,Young,Ahmedabad,Gujarat,36.0,15.0,70.0,,,75.0,4.0,1875.0,1,1.0,75.0,7.5,,,1000.0,2.0,37.5,3.75,,,,,,,,37.5,3.75,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Male Only
+1,RevampMoto,5,13,Vehicles/Electrical Vehicles,3,3.0,0.0,0,Young,Nashik,Maharashtra,,0.01,,,,100.0,1.0,10000.0,1,1.0,100.0,1.5,,,6667.0,2.0,,,,,,,50.0,0.75,,50.0,0.75,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Male Only
+1,HungryHead,5,14,Food and Beverage,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,,5.5,,,80.0,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,50.0,0,Male Only
+1,ShrawaniEngineers,5,15,Beauty/Fashion,2,1.0,1.0,1,Middle,Nagpur,Maharashtra,50.0,,,,,20.0,10.0,200.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,20.0,0,Mixed Team
+1,SkippiIcePops,6,16,Food and Beverage,2,1.0,1.0,1,Middle,Hyderabad,Telangana,,7.5,,,,45.0,5.0,900.0,1,1.0,100.0,15.0,,,667.0,5.0,20.0,3.0,,20.0,3.0,,20.0,3.0,,20.0,3.0,,,,,,,,,,,20.0,3.0,,1.0,1.0,1.0,1.0,,,,-55.0,1,Mixed Team
+1,Menstrupedia,6,17,Children/Education,2,1.0,1.0,1,Middle,Ahmedabad,Gujarat,115.0,,27.0,,,50.0,10.0,500.0,1,1.0,50.0,20.0,,,250.0,1.0,50.0,20.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Mixed Team
+1,Hecoll,6,18,Beauty/Fashion,1,0.0,1.0,0,Middle,Hyderabad,Telangana,107.0,,,,,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,100.0,0,Female Only
+1,RaisingSuperstars,7,19,Children/Education,2,1.0,1.0,1,Middle,Gurgaon,Haryana,1300.0,,,,,100.0,2.0,5000.0,1,1.0,100.0,4.0,,,2500.0,2.0,,,,,,,,,,50.0,2.0,,,,,,,,,,,50.0,2.0,,1.0,1.0,1.0,1.0,,,,0.0,1,Mixed Team
+1,Torch-it,7,20,Children/Education,1,1.0,0.0,0,Middle,Ahmedabad,Gujarat,260.0,1.0,,,,75.0,1.0,7500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,75.0,1,Male Only
+1,Kavach,7,21,Children/Education,2,1.0,1.0,0,Young,Gurgaon,Haryana,,,,,,5.0,10.0,50.0,1,1.0,5.0,10.0,,,50.0,2.0,,,,,,,2.5,5.0,,2.5,5.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Mixed Team
+1,LaKheerDeli,7,22,Food and Beverage,3,1.0,2.0,0,Middle,Pune,Maharashtra,,6.0,,,9.0,50.0,7.5,667.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,50.0,1,Mixed Team
+1,BeyondSnack,8,23,Food and Beverage,1,1.0,0.0,0,Middle,Thiruvananthapuram,Kerala,60.0,20.6,51.0,,,50.0,2.5,2000.0,1,1.0,50.0,2.5,,,2000.0,2.0,,,,,,,,,,25.0,1.25,,,,,,,,,,,25.0,1.25,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,VivalyfInnovations,8,24,Medical/Health,2,1.0,1.0,0,Young,Hyderabad,Telangana,0.0,,,,,56.0,7.5,747.0,1,1.0,56.0,33.33,,,168.0,2.0,,,,,,,28.0,16.66,,,,,28.0,16.66,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Mixed Team
+1,MotionBreeze,8,25,Vehicles/Electrical Vehicles,4,4.0,0.0,0,Middle,Vadodara,Gujarat,0.0,,,,,30.0,3.0,1000.0,1,1.0,30.0,6.0,,,500.0,1.0,,,,,,,,,,,,,,,,,,,,,,30.0,6.0,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,Altor,9,26,Manufacturing,4,4.0,0.0,0,Young,Kolkata,West Bengal,,,,,,50.0,5.0,1000.0,1,1.0,50.0,7.0,,,714.0,2.0,25.0,3.5,,,,,,,,25.0,3.5,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,Ariro,9,27,Manufacturing,2,1.0,1.0,1,Young,Chennai,Tamil Nadu,300.0,25.0,50.0,,,50.0,2.5,2000.0,1,1.0,50.0,10.0,,,500.0,2.0,,,,,,,,,,25.0,5.0,,25.0,5.0,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Mixed Team
+1,KabiraHandmad,9,28,Food and Beverage,2,1.0,1.0,1,Middle,Jaipur,Rajasthan,,160.0,3.0,1.0,,100.0,5.0,2000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,100.0,1,Mixed Team
+1,Nuutjob,10,29,Beauty/Fashion,2,0.0,2.0,0,Young,Ahmedabad,Gujarat,,0.002,70.0,,,25.0,5.0,500.0,1,1.0,25.0,20.0,,,125.0,3.0,8.33,6.66,,,,,,,,8.33,6.66,,8.33,6.66,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Female Only
+1,Meatyour,10,30,Food and Beverage,3,3.0,0.0,0,Middle,Pune,Maharashtra,130.0,2.8,30.0,,,30.0,5.0,600.0,1,1.0,30.0,20.0,,,150.0,3.0,,,,,,,10.0,6.66,,10.0,6.66,,10.0,6.66,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,EventBeep,10,31,Children/Education,3,2.0,1.0,0,Young,Pune,Maharashtra,120.0,,,,,30.0,2.0,1500.0,1,1.0,30.0,3.0,,,1000.0,3.0,,,,,,,,,,10.0,1.0,,10.0,1.0,,,,,,,,10.0,1.0,,1.0,,1.0,1.0,1.0,,,0.0,1,Mixed Team
+1,Gopal's56,11,32,Food and Beverage,1,1.0,0.0,0,Middle,Delhi,Delhi,80.0,33.0,21.0,,,30000.0,25.0,120000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,30000.0,0,Male Only
+1,ARRCOATSurfaceTextures,11,33,Manufacturing,3,3.0,0.0,0,Middle,Delhi,Delhi,,6.0,,20.0,,50.0,5.0,1000.0,1,1.0,50.0,15.0,,,333.0,1.0,,,,,,,50.0,15.0,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,Farda,11,34,Beauty/Fashion,2,1.0,1.0,0,Young,Nagpur,Maharashtra,,0.32,115.0,,,30.0,10.0,300.0,1,1.0,30.0,20.0,,,150.0,2.0,15.0,10.0,,,,,,,,15.0,10.0,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Mixed Team
+1,Auli,12,35,Beauty/Fashion,1,0.0,1.0,0,Middle,Kolkata,West Bengal,250.0,16.0,80.0,10.0,,75.0,4.0,1875.0,1,1.0,75.0,15.0,,,500.0,1.0,75.0,15.0,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Female Only
+1,SweeDesi,12,36,Food and Beverage,2,1.0,1.0,1,Middle,Pune,Maharashtra,,,,,,40.0,3.0,1333.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,40.0,0,Mixed Team
+1,LOKA,12,37,Technology/Software,1,1.0,0.0,0,Young,Delhi,Delhi,,,,,,40.0,5.0,800.0,1,1.0,40.0,24.0,,,167.0,3.0,,,,,,,13.33,8.0,,13.33,8.0,,13.33,8.0,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,Annie,13,38,Children/Education,4,3.0,1.0,1,Young,Bangalore,Karnataka,500.0,4.0,50.0,,,30.0,0.5,6000.0,1,1.0,105.0,3.0,,,3500.0,3.0,35.0,1.0,,,,,35.0,1.0,,,,,35.0,1.0,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,-75.0,1,Mixed Team
+1,Carragreen,13,39,Green/CleanTech,2,0.0,2.0,0,Middle,Indore,Madhya Pradesh,,,,,,50.0,10.0,500.0,1,1.0,50.0,20.0,,,250.0,2.0,,,,,,,25.0,10.0,,,,,25.0,10.0,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Female Only
+1,TheYarnBazaar,13,40,Manufacturing,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,180.0,,,,,50.0,2.0,2500.0,1,1.0,100.0,10.0,,,1000.0,4.0,,,,,,,25.0,2.5,,25.0,2.5,,25.0,2.5,,,,,,,,25.0,2.5,,1.0,,1.0,1.0,1.0,,,-50.0,1,Male Only
+1,TheRenalProject,14,41,Medical/Health,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,300.0,,,,,100.0,3.0,3333.0,1,1.0,100.0,6.0,,,1667.0,2.0,50.0,3.0,,,,,,,,50.0,3.0,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,MorrikoPureFoods,14,42,Food and Beverage,3,2.0,1.0,0,Middle,Valsad,Gujarat,,16.0,,,,100.0,3.0,3333.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,100.0,1,Mixed Team
+1,GoodGoodPiggy,14,43,Technology/Software,2,0.0,2.0,0,Young,Delhi,Delhi,0.0,,,,,45.0,5.0,900.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,45.0,0,Female Only
+1,HammerLifestyle,15,44,Electronics,3,3.0,0.0,0,Young,Panipat,Haryana,1000.0,,,,14.0,30.0,3.0,1000.0,1,1.0,100.0,40.0,,,250.0,1.0,,,,,,,,,,100.0,40.0,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,-70.0,1,Male Only
+1,PNTRobotics,15,45,Technology/Software,2,2.0,0.0,0,Young,Mumbai,Maharashtra,,,,,,50.0,4.0,1250.0,1,1.0,25.0,25.0,25.0,,100.0,1.0,,,,,,,,,,,,,25.0,25.0,25.0,,,,,,,,,,1.0,,1.0,1.0,1.0,,,25.0,1,Male Only
+1,Cocofit,15,46,Food and Beverage,3,3.0,0.0,0,Middle,Hyderabad,Telangana,100.0,,95.0,,,5e-05,5.0,0.0,1,1.0,5e-05,5.0,,,0.0,3.0,1.6e-05,1.666,,,,,1.6e-05,1.666,,1.6e-05,1.666,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,BambooIndia,16,47,Manufacturing,2,1.0,1.0,1,Middle,Pune,Maharashtra,380.0,20.0,,,,80.0,4.0,2000.0,1,1.0,50.0,3.5,30.0,,1429.0,2.0,,,,,,,25.0,1.75,15.0,,,,,,,,,,,,,25.0,1.75,15.0,1.0,,1.0,1.0,1.0,,,30.0,1,Mixed Team
+1,FlyingFur,16,48,Animal/Pets,3,2.0,1.0,0,Middle,Delhi,Delhi,,,,,,75.0,7.0,1071.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,75.0,0,Mixed Team
+1,BeyondWater,16,49,Food and Beverage,2,1.0,1.0,0,Young,Kolkata,West Bengal,,10.0,,,,75.0,4.0,1875.0,1,1.0,75.0,15.0,,,500.0,2.0,37.5,7.5,,,,,,,,37.5,7.5,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Mixed Team
+1,Let'sTry,16,50,Food and Beverage,4,1.0,3.0,1,Middle,Delhi,Delhi,,3.0,55.0,25.0,50.0,45.0,2.0,2250.0,1,1.0,45.0,12.0,,,375.0,2.0,,,,,,,22.5,6.0,,22.5,6.0,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Mixed Team
+1,FindYourKicksIndia,17,51,Beauty/Fashion,3,3.0,0.0,0,Young,Ludhiana,Punjab,,3.5,,,,50.0,10.0,500.0,1,1.0,50.0,25.0,,,200.0,5.0,10.0,5.0,,,,,10.0,5.0,,10.0,5.0,,10.0,5.0,,,,,,,,10.0,5.0,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,AasVidyalaya,17,52,Children/Education,2,1.0,1.0,1,Middle,Mumbai,Maharashtra,150.0,,,,,150.0,3.0,5000.0,1,1.0,150.0,15.0,,,1000.0,3.0,50.0,5.0,,,,,,,,,,,50.0,5.0,,,,,,,,50.0,5.0,,1.0,,1.0,1.0,1.0,,,0.0,1,Mixed Team
+1,Outbox,17,53,Business Services,2,1.0,1.0,0,Young,Kolkata,West Bengal,110.0,,,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,50.0,0,Mixed Team
+1,RoadBounce,17,54,Technology/Software,1,1.0,0.0,0,Middle,Pune,Maharashtra,250.0,,,,,80.0,10.0,800.0,1,1.0,80.0,20.0,,,400.0,1.0,,,,,,,,,,,,,80.0,20.0,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,Mommy'sKitchen,18,55,Food and Beverage,3,2.0,1.0,0,Middle,Mumbai,Maharashtra,92.0,4.5,,,,90.0,3.0,3000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,90.0,0,Mixed Team
+1,IndiaHempandCo,18,56,Food and Beverage,1,0.0,1.0,0,Middle,Bangalore,Karnataka,27.0,2.0,,,12.0,50.0,4.0,1250.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,50.0,1,Female Only
+1,Otua,18,57,Vehicles/Electrical Vehicles,2,2.0,0.0,0,Middle,Gurgaon,Haryana,,,,,,100.0,1.0,10000.0,1,1.0,1.0,1.0,99.0,12.0,100.0,1.0,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,99.0,1.0,,1.0,1.0,1.0,,,99.0,1,Male Only
+1,Anthyesti,18,58,Business Services,1,0.0,1.0,0,Middle,Bangalore,Karnataka,116.0,,50.0,6.0,,50.0,2.5,2000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,50.0,0,Female Only
+1,Ethik,19,59,Manufacturing,2,2.0,0.0,0,Middle,Bangalore,Karnataka,12.0,1.0,,,,15.0,5.0,300.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,15.0,0,Male Only
+1,WeSTOCK,19,60,Animal/Pets,2,2.0,0.0,0,Middle,Ernakulam,Kerala,54.0,,,,,50.0,5.0,1000.0,1,1.0,60.0,10.0,,,600.0,4.0,15.0,2.5,,,,,,,,15.0,2.5,,15.0,2.5,,,,,,,,15.0,2.5,,1.0,,1.0,1.0,1.0,,,-10.0,1,Male Only
+1,KetoIndia,19,61,Food and Beverage,1,1.0,0.0,0,Young,Delhi,Delhi,180.0,15.0,,,,150.0,1.25,12000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,150.0,1,Male Only
+1,Magiclock,19,62,Hardware,3,3.0,0.0,0,Middle,Mumbai,Maharashtra,,0.04,,,,120.0,8.0,1500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,120.0,0,Male Only
+1,TheStatePlate,20,63,Food and Beverage,2,1.0,1.0,0,Young,"Bangalore,Kolkata","Karnataka,West Bengal",,40.0,34.0,,400.0,65.0,2.0,3250.0,1,1.0,40.0,3.0,25.0,,1333.0,1.0,,,,,,,,,,,,,40.0,3.0,25.0,,,,,,,,,,1.0,,1.0,1.0,1.0,,,25.0,1,Mixed Team
+1,Bakarmax,20,64,Technology/Software,2,2.0,0.0,0,Young,Delhi,Delhi,35.0,5.0,,,,35.0,5.0,700.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,35.0,0,Male Only
+1,INACAN,20,65,Food and Beverage,3,3.0,0.0,0,Middle,Pune,Maharashtra,,23.0,,,,50.0,2.0,2500.0,1,1.0,100.0,10.0,,,1000.0,5.0,20.0,2.0,,,,,20.0,2.0,,20.0,2.0,,20.0,2.0,,,,,,,,20.0,2.0,,1.0,,1.0,1.0,1.0,,,-50.0,1,Male Only
+1,Get-A-Whey,21,66,Food and Beverage,2,1.0,1.0,0,Middle,Mumbai,Maharashtra,360.0,0.25,69.0,20.0,12.0,100.0,8.0,1250.0,1,1.0,100.0,15.0,,,667.0,3.0,,,,33.33,5.0,,,,,33.33,5.0,,,,,,,,,,,33.33,5.0,,,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+1,Sid07Designs,21,67,Hardware,1,1.0,0.0,0,Young,Jammu,Jammu & Kashmir,,1.0,,,,47.0,10.0,470.0,1,1.0,25.0,75.0,22.0,,33.0,1.0,,,,,,,,,,,,,25.0,75.0,22.0,,,,,,,,,,,1.0,1.0,1.0,1.0,,,22.0,1,Male Only
+1,TheQuirkyNaari,21,68,Beauty/Fashion,1,0.0,1.0,0,Young,Mathura,Uttar Pradesh,,3.0,,,,35.0,5.0,700.0,1,1.0,35.0,24.0,,,146.0,2.0,,,,17.5,12.0,,17.5,12.0,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,0.0,1,Female Only
+1,HairOriginals,22,69,Beauty/Fashion,3,3.0,0.0,0,Middle,Gurgaon,Haryana,,55.0,62.0,,,60.0,2.0,3000.0,1,1.0,60.0,4.0,,,1500.0,3.0,,,,,,,20.0,1.33,,,,,20.0,1.33,,,,,,,,20.0,1.33,,,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+1,Poo-de-Cologne,22,70,Beauty/Fashion,1,0.0,1.0,0,Middle,Mumbai,Maharashtra,,0.75,150.0,,,75.0,5.0,1500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,75.0,0,Female Only
+1,Moonshine,22,71,Food and Beverage,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,372.0,,70.0,,,80.0,0.5,16000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,80.0,1,Male Only
+1,Falhari,22,72,Food and Beverage,3,3.0,0.0,0,Middle,Gurgaon,Haryana,,1.0,25.0,,,50.0,2.0,2500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,50.0,1,Male Only
+1,NamhyaFoods,23,73,Food and Beverage,1,0.0,1.0,0,Young,Jammu,Jammu & Kashmir,,16.0,,34.0,70.0,100.0,5.0,2000.0,1,1.0,50.0,10.0,50.0,,500.0,1.0,,,,,,,,,,50.0,10.0,50.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,50.0,1,Female Only
+1,UrbanMonkey,23,74,Beauty/Fashion,1,1.0,0.0,0,Young,Mumbai,Maharashtra,2500.0,200.0,,25.0,,100.0,1.0,10000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,100.0,1,Male Only
+1,GuardianGears,23,75,Manufacturing,2,1.0,1.0,1,Middle,Hyderabad,Telangana,250.0,21.0,50.0,15.0,,30.0,5.0,600.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,30.0,1,Mixed Team
+1,ModernMyth,23,76,Beauty/Fashion,2,1.0,1.0,0,Young,Delhi,Delhi,,14.0,,,140.0,75.0,5.0,1500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,75.0,0,Mixed Team
+1,TheSassBar,24,77,Beauty/Fashion,1,0.0,1.0,0,Young,Mumbai,Maharashtra,,7.0,65.0,55.0,,40.0,8.0,500.0,1,1.0,50.0,35.0,,,143.0,2.0,,,,,,,25.0,17.5,,,,,,,,,,,,,,25.0,17.5,,1.0,1.0,1.0,,1.0,,,-10.0,1,Female Only
+1,KGAgrotech,24,78,Agriculture,2,2.0,0.0,0,Young,Malegaon,Maharashtra,0.0,,,,,30.0,10.0,300.0,1,1.0,10.0,40.0,20.0,,25.0,1.0,,,,,,,,,,,,,10.0,40.0,20.0,,,,,,,,,,1.0,1.0,1.0,,1.0,,,20.0,1,Male Only
+1,NuskhaKitchen,24,79,Food and Beverage,2,1.0,1.0,0,Middle,Jaipur,Rajasthan,,1.45,,,,20.0,10.0,200.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,20.0,0,Mixed Team
+1,PawsIndia,25,80,Animal/Pets,1,0.0,1.0,0,Young,Mumbai,Maharashtra,300.0,20.0,,16.0,350.0,50.0,4.0,1250.0,1,1.0,50.0,15.0,,,333.0,1.0,,,,,,,50.0,15.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,0.0,1,Female Only
+1,SunfoxTechnologies,25,81,Medical/Health,4,4.0,0.0,0,Young,Dehradun,Uttarakhand,120.0,5.0,,,,100.0,2.0,5000.0,1,1.0,100.0,6.0,,,1667.0,5.0,20.0,1.2,,20.0,1.2,,20.0,1.2,,,,,20.0,1.2,,,,,,,,20.0,1.2,,1.0,1.0,1.0,,1.0,,,0.0,1,Male Only
+1,Alpino,25,82,Food and Beverage,4,4.0,0.0,0,Young,Surat,Gujarat,,,38.0,,,150.0,2.0,7500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,150.0,1,Male Only
+1,IsakFragrances,26,83,Beauty/Fashion,1,0.0,1.0,0,Young,Lucknow,Uttar Pradesh,,3.5,,,,50.0,8.0,625.0,1,1.0,50.0,50.0,,,100.0,1.0,,,,,,,,,,,,,50.0,50.0,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,0.0,1,Female Only
+1,JulaaAutomation,26,84,Manufacturing,3,3.0,0.0,0,Middle,Ahmedabad,Gujarat,0.0,,,,,50.0,10.0,500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,50.0,0,Male Only
+1,RarePlanet,26,85,Manufacturing,2,2.0,0.0,0,Middle,Kolkata,West Bengal,,12.0,,10.0,6000.0,65.0,1.0,6500.0,1,1.0,65.0,3.0,,,2167.0,1.0,65.0,3.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,0.0,1,Male Only
+1,ThekaCoffee,27,86,Food and Beverage,1,1.0,0.0,0,Young,Gandhinagar,Gujarat,180.0,4.0,,,12.0,50.0,10.0,500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,50.0,0,Male Only
+1,WattTechnovations,27,87,Medical/Health,1,1.0,0.0,0,Young,Pune,Maharashtra,,,,,,0.00101,2.0,0.0,1,1.0,0.00101,4.0,,,0.0,4.0,0.0002525,1.0,,,,,0.0002525,1.0,,,,,0.0002525,1.0,,,,,,,,0.0002525,1.0,,1.0,1.0,1.0,,1.0,,,0.0,1,Male Only
+1,AlisteTechnologies,27,88,Technology/Software,6,6.0,0.0,0,Young,Noida,Uttar Pradesh,63.0,7.5,,40.0,,60.0,5.0,1200.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,60.0,1,Male Only
+1,InsuranceSamadhan,27,89,Business Services,3,2.0,1.0,0,Middle,Noida,Uttar Pradesh,104.0,22.0,,,,100.0,1.0,10000.0,1,1.0,100.0,4.0,,,2500.0,1.0,,,,,,,,,,,,,100.0,4.0,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,0.0,1,Mixed Team
+1,HumpyA2,28,90,Food and Beverage,3,2.0,1.0,0,Middle,Pune,Maharashtra,208.0,,44.0,,,75.0,4.0,1875.0,1,1.0,100.0,15.0,,,667.0,3.0,,,,33.33,5.0,,,,,,,,33.33,5.0,,,,,,,,33.33,5.0,,1.0,1.0,1.0,,1.0,,,-25.0,1,Mixed Team
+1,KunafaWorld,28,91,Food and Beverage,2,1.0,1.0,1,Young,Mangalore,Karnataka,200.0,30.0,,30.0,,90.0,5.0,1800.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,90.0,0,Mixed Team
+1,GoldSafeSolutions,28,92,Manufacturing,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,60.0,,25.0,,,50.0,5.0,1000.0,1,1.0,50.0,30.0,,,167.0,3.0,,,,16.66,10.0,,,,,,,,16.66,10.0,,,,,,,,16.66,10.0,,1.0,1.0,1.0,,1.0,,,0.0,1,Male Only
+1,WakaoFoods,29,93,Food and Beverage,1,1.0,0.0,0,Middle,Goa,Goa,72.0,6.0,,,,75.0,5.0,1500.0,1,1.0,75.0,21.0,,,357.0,3.0,25.0,7.0,,25.0,7.0,,,,,,,,,,,,,,,,,25.0,7.0,,1.0,1.0,1.0,,1.0,,,0.0,1,Male Only
+1,PDDFalcon,29,94,Manufacturing,2,1.0,1.0,1,Young,Gandhinagar,Gujarat,242.0,,30.0,,300.0,75.0,3.0,2500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,75.0,1,Mixed Team
+1,PlayBoxTV,29,95,Business Services,2,2.0,0.0,0,Young,Mumbai,Maharashtra,1020.0,87.0,,,,100.0,3.5,2857.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,100.0,1,Male Only
+1,Sippline,30,96,Manufacturing,1,1.0,0.0,0,Middle,Pune,Maharashtra,,,,,,75.0,15.0,500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,75.0,0,Male Only
+1,KabaddiAdda,30,97,Fitness/Sports/Outdoors,2,2.0,0.0,0,Middle,Bangalore,Karnataka,250.0,,80.0,30.0,,80.0,1.0,8000.0,1,1.0,80.0,6.0,,,1333.0,2.0,40.0,3.0,,40.0,3.0,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Male Only
+1,ShadesofSpring,30,98,Business Services,2,1.0,1.0,1,Young,Bangalore,Karnataka,900.0,,30.0,,,300.0,1.0,30000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,300.0,0,Mixed Team
+1,Scholify,30,99,Children/Education,1,1.0,0.0,0,Middle,Bangalore,Karnataka,0.0,,,,,50.0,7.5,667.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,50.0,0,Male Only
+1,Scrapshala,31,100,Manufacturing,2,0.0,2.0,0,Middle,Varanasi,Uttar Pradesh,27.0,2.0,,,,50.0,10.0,500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,50.0,0,Female Only
+1,Sabjikothi,31,101,Manufacturing,2,1.0,1.0,0,Young,Bhagalpur,Bihar,0.0,,,,,60.0,2.5,2400.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,60.0,0,Mixed Team
+1,AyuRythm,31,102,Medical/Health,3,3.0,0.0,0,Middle,Bangalore,Karnataka,,,,,,75.0,2.0,3750.0,1,1.0,75.0,2.68,,,2799.0,1.0,,,,,,,,,,75.0,2.68,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Male Only
+1,Astrix,31,103,Manufacturing,2,1.0,1.0,1,Middle,Coimbatore,Tamil Nadu,75.0,18.0,,,,75.0,3.0,2500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,75.0,0,Mixed Team
+1,TheaAndSid,32,104,Business Services,2,0.0,2.0,0,Middle,Mumbai,Maharashtra,16.0,10.0,75.0,30.0,,80.0,7.0,1143.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,80.0,0,Female Only
+1,ExperentialEtc,32,105,Technology/Software,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,100.0,,,,,200.0,4.0,5000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,200.0,1,Male Only
+1,GrowFitter,32,106,Technology/Software,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,170.0,,,,,50.0,1.0,5000.0,1,1.0,50.0,2.0,,,2500.0,1.0,,,,,,,,,,50.0,2.0,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Male Only
+1,C3Med-Tech,32,107,Medical/Health,2,1.0,1.0,1,Middle,Ahmedabad,Gujarat,,,,,,35.0,6.0,583.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,35.0,1,Mixed Team
+1,ColourMeMad-CMM,33,108,Beauty/Fashion,2,1.0,1.0,1,Middle,Mumbai,Maharashtra,,0.66,,,,40.0,10.0,400.0,1,1.0,40.0,25.0,,,160.0,1.0,40.0,25.0,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,0.0,1,Mixed Team
+1,Mavi's,33,109,Food and Beverage,2,1.0,1.0,1,Middle,Thane,Maharashtra,,2.0,,,,40.0,5.0,800.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,,40.0,0,Mixed Team
+1,TweekLabs,33,110,Fitness/Sports/Outdoors,4,4.0,0.0,0,Middle,Delhi,Delhi,,,,,,40.0,2.0,2000.0,1,1.0,60.0,10.0,,,600.0,3.0,,,,,,,20.0,3.33,,,,,20.0,3.33,,,,,,,,20.0,3.33,,1.0,,1.0,1.0,1.0,,,-20.0,1,Male Only
+1,Proxgy,33,111,Technology/Software,2,2.0,0.0,0,Middle,Delhi,Delhi,,,,,,35.0,1.0,3500.0,1,1.0,100.0,10.0,,,1000.0,2.0,,,,,,,,,,,,,50.0,5.0,,,,,,,,50.0,5.0,,1.0,,1.0,1.0,1.0,,,-65.0,1,Male Only
+1,NomadFoodProject,34,112,Food and Beverage,2,2.0,0.0,0,Young,"Delhi,Pune","Delhi,Maharashtra",,3.0,70.0,,,40.0,10.0,400.0,1,1.0,40.0,20.0,,,200.0,4.0,10.0,5.0,,10.0,5.0,,,,,,,,,,,,,,,,,20.0,10.0,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+1,TweeInOne,34,113,Beauty/Fashion,1,0.0,1.0,0,Young,Mumbai,Maharashtra,,,,,,30.0,7.5,400.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,30.0,0,Female Only
+1,GreenProtein,34,114,Food and Beverage,2,1.0,1.0,1,Middle,Mumbai,Maharashtra,,12.0,40.0,,,60.0,2.0,3000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,60.0,1,Mixed Team
+1,On2Cook,34,115,Food and Beverage,1,1.0,0.0,0,Middle,Ahmedabad,Gujarat,0.0,,,,,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,0,Male Only
+1,JainShikanji,35,116,Food and Beverage,1,1.0,0.0,0,Middle,Modinagar,Uttar Pradesh,,2.0,,,,40.0,8.0,500.0,1,1.0,40.0,30.0,,,133.0,4.0,,,,10.0,7.5,,10.0,7.5,,10.0,7.5,,,,,,,,,,,10.0,7.5,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+1,Woloo,35,117,Technology/Software,3,1.0,2.0,0,Middle,Mumbai,Maharashtra,108.0,,,,,50.0,4.0,1250.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,1,Mixed Team
+1,ElcareIndia,35,118,Medical/Health,3,2.0,1.0,0,Middle,Mumbai,Maharashtra,60.0,,30.0,,,100.0,2.5,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,0,Mixed Team
+1,SneaKare,36,119,Beauty/Fashion,1,1.0,0.0,0,Young,Delhi,Delhi,,7.0,,,,20.0,5.0,400.0,1,1.0,21.0,12.0,,,175.0,3.0,7.0,4.0,,7.0,4.0,,,,,7.0,4.0,,,,,,,,,,,,,,1.0,1.0,,1.0,1.0,,,-1.0,1,Male Only
+1,FrenchCrown,36,120,Beauty/Fashion,2,2.0,0.0,0,Middle,Surat,Gujarat,7200.0,,70.0,,,150.0,0.33,45455.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,1.0,,,150.0,1,Male Only
+1,StoreMyGoods,36,121,Business Services,3,2.0,1.0,1,Middle,Noida,Uttar Pradesh,100.0,,,,,100.0,1.75,5714.0,1,1.0,50.0,4.0,50.0,,1250.0,2.0,25.0,2.0,25.0,,,,,,,,,,25.0,2.0,25.0,,,,,,,,,,1.0,1.0,,1.0,1.0,,,50.0,1,Mixed Team
+1,Devnagri,36,122,Technology/Software,2,2.0,0.0,0,Middle,Delhi,Delhi,500.0,,,,,100.0,1.0,10000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,1.0,,,100.0,1,Male Only
+1,WitBlox,0,123,Manufacturing,2,1.0,1.0,0,Middle,Mumbai,Maharashtra,,,,,,60.0,3.0,2000.0,1,1.0,60.0,10.0,,,600.0,2.0,,,,,,,,,,,,,30.0,5.0,,,,,,,,30.0,5.0,,,,,,1.0,,,0.0,1,Mixed Team
+1,Kineer,0,124,Food and Beverage,2,1.0,0.0,0,Middle,Pune,Maharashtra,,2.0,,,,100.0,10.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100.0,0,Male Only
+1,PiChem,0,125,Manufacturing,1,1.0,0.0,0,Young,Lucknow,Uttar Pradesh,,1.77,50.0,,,40.0,5.0,800.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,40.0,0,Male Only
+1,Clensta,0,126,Beauty/Fashion,1,1.0,0.0,0,Middle,Delhi,Delhi,,150.0,,,,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100.0,0,Male Only
+1,InfinitiInsects,0,127,Animal/Pets,2,1.0,1.0,0,Middle,Bangalore,Karnataka,,0.5,,,,25.0,10.0,250.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,25.0,0,Mixed Team
+1,AshwaPro,0,128,Business Services,1,1.0,0.0,0,Middle,Jaipur,Rajasthan,,,,,,50.0,10.0,500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,50.0,0,Male Only
+1,Mine4Nine,0,129,Beauty/Fashion,2,1.0,1.0,1,Middle,Gurgaon,Haryana,260.0,,,,,75.0,4.0,1875.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,75.0,0,Mixed Team
+1,StudioBeej,0,130,Beauty/Fashion,1,0.0,1.0,0,Middle,Mumbai,Maharashtra,112.0,,,,,75.0,7.5,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,75.0,0,Female Only
+1,Sattuz,0,131,Food and Beverage,2,1.0,1.0,1,Middle,Madhubani,Bihar,25.0,,,,,25.0,5.0,500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,25.0,0,Mixed Team
+1,Scintiglo,0,132,Medical/Health,1,1.0,0.0,0,Middle,Indore,Madhya Pradesh,0.0,,,,,75.0,1.0,7500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,75.0,1,Male Only
+1,Glii,0,133,Business Services,4,3.0,0.0,0,Middle,Noida,Uttar Pradesh,,,,,,40.0,4.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,40.0,0,Male Only
+1,StanleeIndia,0,134,Electronics,3,3.0,0.0,0,Middle,Delhi,Delhi,,,,,,60.0,3.0,2000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,60.0,0,Male Only
+1,SpaceKidzIndia,0,135,Manufacturing,2,1.0,1.0,0,Middle,Chennai,Tamil Nadu,,,,,,100.0,2.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100.0,0,Mixed Team
+1,UrbanNaps,0,136,Business Services,2,2.0,0.0,0,Young,Ahmedabad,Gujarat,,,,,,50.0,4.0,1250.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,50.0,1,Male Only
+1,Gizmoswala,0,137,Entertainment,3,2.0,1.0,0,Middle,Mumbai,Maharashtra,,7.0,40.0,,,75.0,5.0,1500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,75.0,0,Mixed Team
+1,ZyppElectric,0,138,Vehicles/Electrical Vehicles,2,1.0,1.0,1,Young,Gurgaon,Haryana,,,,,,220.0,1.0,22000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,220.0,0,Mixed Team
+1,Picsniff,0,139,Technology/Software,1,1.0,0.0,0,Young,Mumbai,Maharashtra,,,,,,55.0,1.0,5500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,55.0,1,Male Only
+1,Deciwood,0,140,Electronics,2,2.0,0.0,0,Young,Delhi,Delhi,,,,,,50.0,3.5,1429.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,50.0,0,Male Only
+1,HappyBar,0,141,Food and Beverage,3,2.0,1.0,0,Middle,Hyderabad,Telangana,,29.0,,,,60.0,2.0,3000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,60.0,0,Mixed Team
+1,Tathastulive,0,142,Business Services,3,2.0,1.0,1,Middle,Ahmedabad,Gujarat,,,,,,50.0,10.0,500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,50.0,0,Mixed Team
+1,BandsandCups,0,143,Beauty/Fashion,1,0.0,1.0,0,Middle,Chennai,Tamil Nadu,,1.0,60.0,,,40.0,10.0,400.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,40.0,0,Female Only
+1,MyWealthProtector,0,144,Business Services,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,,2.0,,,,50.0,2.5,2000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,50.0,0,Male Only
+1,TheIris,0,145,Manufacturing,2,1.0,1.0,0,Young,Bangalore,Karnataka,,,,,,10.0,15.0,67.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,0,Mixed Team
+1,Canebot,0,146,Food and Beverage,2,1.0,1.0,1,Middle,Pune,Maharashtra,200.0,,,,,100.0,2.5,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100.0,0,Mixed Team
+1,OyeDelhiOye,0,147,Food and Beverage,2,2.0,0.0,0,Middle,Delhi,Delhi,,,,,,35.0,10.0,350.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,35.0,0,Male Only
+1,InaliAssistiveTech,0,148,Medical/Health,2,2.0,0.0,0,Young,Pune,Maharashtra,,,,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,50.0,0,Male Only
+1,Meera'sCelebrations,0,149,Business Services,2,1.0,1.0,1,Middle,Ludhiana,Punjab,,,,,,50.0,25.0,200.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,50.0,0,Mixed Team
+1,Artment,0,150,Lifestyle/Home,2,1.0,1.0,0,Young,Gurgaon,Haryana,,100.0,,,,170.0,2.5,6800.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,170.0,1,Mixed Team
+1,Powertree,0,151,Manufacturing,2,2.0,0.0,0,Middle,Gandhinagar,Gujarat,,,,,,150.0,2.5,6000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,150.0,0,Male Only
+1,Eume,0,152,Beauty/Fashion,3,2.0,1.0,1,Middle,Mumbai,Maharashtra,1200.0,,,,,150.0,2.0,7500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,150.0,1,Mixed Team
+2,Hoovu,1,153,Business Services,2,0.0,2.0,0,Young,Bangalore,Karnataka,,65.0,,,,80.0,1.0,8000.0,1,1.0,100.0,2.0,,,5000.0,2.0,,,,,,,,,,50.0,1.0,,50.0,1.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-20.0,1,Female Only
+2,Dorji,1,154,Food and Beverage,2,2.0,0.0,0,Young,Darjeeling,West Bengal,,11.0,,,,30.0,5.0,600.0,1,1.0,30.0,15.0,,,200.0,3.0,,,,10.0,5.0,,10.0,5.0,,,,,10.0,5.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,Recode,1,155,Beauty/Fashion,2,2.0,0.0,0,Middle,Ludhiana,Punjab,,,,,,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,0,Male Only
+2,VeryMuchIndian,2,156,Beauty/Fashion,2,1.0,1.0,1,Middle,Pune,Maharashtra,150.0,,35.0,,,50.0,3.0,1667.0,1,1.0,50.0,10.0,,,500.0,2.0,25.0,5.0,,,,,,,,25.0,5.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,WatchoutWearables,2,157,Electronics,2,2.0,0.0,0,Young,Thane,Maharashtra,,25.0,,,,200.0,5.0,4000.0,1,1.0,100.0,10.0,100.0,,1000.0,2.0,,,,50.0,5.0,50.0,50.0,5.0,50.0,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,1,Male Only
+2,SoupX,2,158,Food and Beverage,2,2.0,0.0,0,Young,Delhi,Delhi,,,45.0,,,75.0,6.0,1250.0,1,1.0,50.0,18.0,25.0,,277.7777778,1.0,,,,50.0,18.0,25.0,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,25.0,1,Male Only
+2,ATMOSPHERE,3,159,Food and Beverage,2,0.0,2.0,0,Young,Delhi,Delhi,,,,,,75.0,3.0,2500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,75.0,1,Female Only
+2,Stage,3,160,Entertainment,3,3.0,0.0,0,Young,"Bhiwani,Barnagar","Haryana,Madhya Pradesh",,,,,,300.0,1.0,30000.0,1,1.0,150.0,0.6,150.0,,25000.0,3.0,50.0,0.2,50.0,,,,,,,50.0,0.2,50.0,50.0,0.2,50.0,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,150.0,1,Male Only
+2,Girgit,3,161,Beauty/Fashion,2,1.0,1.0,1,Young,Mumbai,Maharashtra,,,,,,20.0,10.0,200.0,1,1.0,20.0,20.0,,,100.0,1.0,20.0,20.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,GearHeadMotors,4,162,Vehicles/Electrical Vehicles,2,2.0,0.0,0,Young,Hyderabad,Telangana,,,,,,75.0,2.0,3750.0,1,1.0,100.0,6.67,,,1499.250375,2.0,,,,,,,,,,50.0,3.335,,50.0,3.335,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-25.0,1,Male Only
+2,PatilKaki,4,163,Food and Beverage,3,2.0,1.0,0,Young,Mumbai,Maharashtra,,,,,,40.0,2.5,1600.0,1,1.0,40.0,4.0,,,1000.0,2.0,,,,,,,20.0,2.0,,,,,20.0,2.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,Brandsdaddy,4,164,Manufacturing,2,1.0,1.0,1,Middle,Mumbai,Maharashtra,,12.0,60.0,,,70.0,5.0,1400.0,1,1.0,35.0,5.0,35.0,,700.0,1.0,35.0,5.0,35.0,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,35.0,1,Mixed Team
+2,Winston,5,165,Beauty/Fashion,2,1.0,1.0,1,Middle,Faridabad,Haryana,,46.0,,,,100.0,4.0,2500.0,1,1.0,100.0,10.0,,,1000.0,2.0,,,,50.0,5.0,,50.0,5.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,Flatheads,5,166,Beauty/Fashion,1,1.0,0.0,0,Middle,Bangalore,Karnataka,,,,,,75.0,3.0,2500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,75.0,1,Male Only
+2,OrganicSmokes,5,167,Beauty/Fashion,3,3.0,0.0,0,Middle,Delhi,Delhi,,40.0,,,,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,0,Male Only
+2,TeaFit,6,168,Food and Beverage,3,2.0,1.0,0,Young,Mumbai,Maharashtra,,,,,,50.0,3.0,1666.666667,1,1.0,50.0,8.0,,,625.0,4.0,,,,12.5,2.0,,12.5,2.0,,12.5,2.0,,12.5,2.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,Haqdarshak,6,169,Business Services,2,1.0,1.0,0,Middle,Shimla,Himachal Pradesh,,,,,,100.0,0.5,20000.0,1,1.0,100.0,2.0,,,5000.0,3.0,33.33,0.666,,,,,,,,33.33,0.666,,33.33,0.666,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,Bhaskar'sPuranpoliGhar,6,170,Food and Beverage,3,3.0,0.0,0,Middle,Thane,Maharashtra,,,,,,75.0,1.0,7500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,75.0,0,Male Only
+2,GunjanAppsStudios,7,171,Technology/Software,2,1.0,1.0,1,Middle,Kolkata,West Bengal,2400.0,,,,,250.0,1.0,25000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,250.0,0,Mixed Team
+2,TheSimplySalad,7,172,Food and Beverage,2,1.0,1.0,0,Young,Ahmedabad,Gujarat,,,,,,30.0,10.0,300.0,1,1.0,30.0,10.0,,,300.0,2.0,,,,15.0,5.0,,,,,15.0,5.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,AyuSynk,7,173,Medical/Health,3,3.0,0.0,0,Middle,Mumbai,Maharashtra,,,,,,100.0,1.5,6666.666667,1,1.0,50.0,3.5,50.0,10.0,1428.571429,1.0,50.0,3.5,50.0,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,1,Male Only
+2,AtypicalAdvantage,8,174,Technology/Software,1,1.0,0.0,0,Middle,Jamshedpur,Jharkhand,,,,,,30.0,1.0,3000.0,1,1.0,30.0,3.0,,,1000.0,2.0,15.0,1.5,,,,,,,,15.0,1.5,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,HouseOfChikankari,8,175,Beauty/Fashion,2,0.0,2.0,0,Middle,Delhi,Delhi,,,,,,75.0,1.0,7500.0,1,1.0,75.0,3.75,,,2000.0,2.0,,,,,,,,,,37.5,1.875,,37.5,1.875,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Female Only
+2,MagicOfMemories,8,176,Beauty/Fashion,1,0.0,1.0,0,Middle,Delhi,Delhi,,,,,,25.0,5.0,500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,25.0,0,Female Only
+2,Paradyes,9,177,Beauty/Fashion,2,1.0,1.0,1,Young,Ahmedabad,Gujarat,350.0,,,,,65.0,1.0,6500.0,1,1.0,65.0,2.0,,,3250.0,2.0,,,,32.5,1.0,,,,,32.5,1.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,Nestroots,9,178,Lifestyle/Home,1,0.0,1.0,0,Middle,Delhi,Delhi,,,,,,50.0,1.0,5000.0,1,1.0,50.0,2.0,,,2500.0,1.0,50.0,2.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Female Only
+2,Zillionaire,10,179,Beauty/Fashion,2,2.0,0.0,0,Young,Jaipur,Rajasthan,100.0,,,,,50.0,3.3,1515.151515,1,1.0,100.0,10.0,,,1000.0,1.0,,,,,,,100.0,10.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-50.0,1,Male Only
+2,Credmate,10,180,Technology/Software,2,2.0,0.0,0,Middle,Ludhiana,Punjab,,130.0,,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,0,Male Only
+2,Freebowler,10,181,Fitness/Sports/Outdoors,2,2.0,0.0,0,Middle,Bangalore,Karnataka,,,,,,75.0,7.5,1000.0,1,1.0,25.0,7.5,50.0,10.0,333.3333333,1.0,25.0,7.5,50.0,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,1,Male Only
+2,ABCSports&Fitness,11,182,Fitness/Sports/Outdoors,2,2.0,0.0,0,Middle,Pune,Maharashtra,,,,,,40.0,2.0,2000.0,1,1.0,40.0,10.0,,,400.0,1.0,,,,,,,,,,,,,40.0,10.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,Primebook,11,183,Technology/Software,4,4.0,0.0,0,Middle,Delhi,Delhi,,,,,,75.0,1.5,5000.0,1,1.0,75.0,3.0,,,2500.0,2.0,,,,,,,,,,37.5,1.5,,37.5,1.5,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,DailyDump,11,184,Manufacturing,2,1.0,1.0,0,Middle,Bangalore,Karnataka,,,,,,80.0,4.0,2000.0,1,1.0,30.0,4.0,50.0,10.0,750.0,1.0,30.0,4.0,50.0,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,1,Mixed Team
+2,GharSoaps,12,185,Beauty/Fashion,2,2.0,0.0,0,Middle,Pune,Maharashtra,,,,,,60.0,2.0,3000.0,1,1.0,60.0,4.0,,,1500.0,1.0,,,,,,,,,,60.0,4.0,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,Janitri,12,186,Medical/Health,1,1.0,0.0,0,Middle,Alwar,Rajasthan,,,,,,100.0,2.5,4000.0,1,1.0,100.0,2.5,,,4000.0,1.0,100.0,2.5,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,JaipurWatchCompany,12,187,Manufacturing,1,1.0,0.0,0,Middle,Jaipur,Rajasthan,,,75.0,,,50.0,2.0,2500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,50.0,0,Male Only
+2,InsideFPV,13,188,Manufacturing,3,2.0,1.0,0,Young,Surat,Gujarat,,,,,,75.0,4.0,1875.0,1,1.0,75.0,15.0,,,500.0,4.0,18.75,3.75,,,,,,,,18.75,3.75,,18.75,3.75,,,,,18.75,3.75,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Mixed Team
+2,Angrakhaa,13,189,Beauty/Fashion,2,0.0,2.0,0,Young,Delhi,Delhi,,,,,,40.0,5.0,800.0,1,1.0,40.0,20.0,,,200.0,1.0,,,,,,,,,,,,,,,,,,,40.0,20.0,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Female Only
+2,Diabexy,13,190,Food and Beverage,2,1.0,1.0,1,Middle,Gurgaon,Haryana,,100.0,,,,150.0,1.0,15000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,150.0,1,Mixed Team
+2,Kyari,14,191,Manufacturing,2,1.0,1.0,0,Young,Ghaziabad,Uttar Pradesh,,10.0,,,,51.0,1.0,5100.0,1,1.0,51.0,6.0,,,850.0,2.0,,,,,,,25.5,3.0,,,,,25.5,3.0,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Mixed Team
+2,MoppFoods,14,192,Food and Beverage,2,1.0,1.0,1,Middle,Delhi,Delhi,,,,,,75.0,2.25,3333.333333,1,1.0,75.0,5.0,,,1500.0,1.0,,,,,,,,,,,,,,,,,,,75.0,5.0,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Mixed Team
+2,Econiture,14,193,Green/CleanTech,4,4.0,0.0,0,Middle,Amaravati,Maharashtra,,,,,,50.0,8.0,625.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,50.0,0,Male Only
+2,Dobiee,15,194,Food and Beverage,2,2.0,0.0,0,Middle,Shinde,Maharashtra,,32.0,23.0,,,72.0,2.0,3600.0,1,1.0,72.0,6.5,,,1107.692308,1.0,,,,,,,,,,,,,,,,,,,72.0,6.5,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,FastBeetle,15,195,Business Services,2,2.0,0.0,0,Young,Srinagar,Jammu & Kashmir,,25.0,54.0,,,90.0,3.0,3000.0,1,1.0,90.0,7.5,,,1200.0,2.0,,,,,,,,,,45.0,3.75,,45.0,3.75,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,Pflow,15,196,Medical/Health,2,1.0,1.0,1,Middle,Dhule,Maharashtra,,,80.0,,,60.0,1.0,6000.0,1,1.0,60.0,6.0,,,1000.0,2.0,30.0,3.0,,,,,,,,,,,,,,,,,30.0,3.0,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Mixed Team
+2,VSMani,16,197,Food and Beverage,3,3.0,0.0,0,Middle,Bangalore,Karnataka,,63.0,,,,60.0,1.5,4000.0,1,1.0,19.0,1.0,41.0,10.0,1900.0,1.0,19.0,1.0,41.0,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,41.0,1,Male Only
+2,Sepal,16,198,Manufacturing,2,2.0,0.0,0,Middle,Hyderabad,Telangana,,,37.0,,,50.0,1.0,5000.0,1,1.0,50.0,2.0,,,2500.0,1.0,,,,,,,,,,,,,50.0,2.0,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,Solinas,16,199,Business Services,4,3.0,1.0,0,Middle,Chennai,Tamil Nadu,120.0,,,,,90.0,2.0,4500.0,1,1.0,90.0,3.0,,,3000.0,2.0,,,,,,,45.0,1.5,,,,,45.0,1.5,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Mixed Team
+2,AvimeeHerbal,17,200,Beauty/Fashion,5,3.0,2.0,1,Middle,Surat,Gujarat,,165.0,69.0,,,280.0,0.5,56000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,280.0,1,Mixed Team
+2,eyenic,17,201,Beauty/Fashion,2,2.0,0.0,0,Middle,Delhi,Delhi,,15.0,45.0,21.0,,75.0,6.0,1250.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,75.0,0,Male Only
+2,ekatra,17,202,Lifestyle/Home,2,0.0,2.0,0,Middle,Kota,Rajasthan,,5.0,80.0,28.0,,40.0,10.0,400.0,1,1.0,20.0,20.0,20.0,,100.0,2.0,,,,,,,,,,,,,10.0,10.0,10.0,,,,10.0,10.0,10.0,,,,1.0,,1.0,1.0,1.0,,1.0,20.0,1,Female Only
+2,Raasa,18,203,Food and Beverage,1,1.0,0.0,0,Middle,Delhi,Delhi,,,,,,50.0,5.0,1000.0,1,1.0,50.0,25.0,,,200.0,1.0,,,,,,,50.0,25.0,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,NeoMotion,18,204,Manufacturing,3,3.0,0.0,0,Middle,Chennai,Tamil Nadu,470.0,,,,,100.0,1.0,10000.0,1,1.0,100.0,1.0,,,10000.0,1.0,,,,,,,,,,,,,100.0,1.0,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,licksters,18,205,Food and Beverage,2,1.0,1.0,1,Middle,Nagpur,Maharashtra,86.0,14.0,,,,50.0,5.0,1000.0,1,1.0,25.0,5.0,25.0,,500.0,1.0,,,,,,,,,,,,,,,,,,,25.0,5.0,25.0,,,,1.0,,1.0,1.0,1.0,,1.0,25.0,1,Mixed Team
+2,Sayonara,18,206,Beauty/Fashion,1,1.0,0.0,0,Middle,Kolkata,West Bengal,0.0,,,,,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,100.0,0,Male Only
+2,PMV,19,207,Vehicles/Electrical Vehicles,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,0.0,,,,,100.0,1.0,10000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,1,Male Only
+2,SpiceStory,19,208,Food and Beverage,3,2.0,1.0,0,Middle,Mumbai,Maharashtra,410.0,57.0,,,,70.0,2.0,3500.0,1,1.0,70.0,5.0,,,1400.0,1.0,70.0,5.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,Bullspree,19,209,Technology/Software,3,3.0,0.0,0,Middle,Ahmedabad,Gujarat,,,,,,75.0,1.5,5000.0,1,1.0,75.0,2.86,,,2622.377622,2.0,,,,,,,,,,37.5,1.43,,37.5,1.43,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,Snitch,20,210,Beauty/Fashion,1,1.0,0.0,0,Middle,Bangalore,Karnataka,,,,,,150.0,0.5,30000.0,1,1.0,150.0,1.5,,,10000.0,5.0,30.0,0.3,,30.0,0.3,,30.0,0.3,,30.0,0.3,,30.0,0.3,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,Portl,20,211,Business Services,3,3.0,0.0,0,Middle,Hyderabad,Telangana,,,45.0,,,150.0,1.0,15000.0,1,1.0,150.0,2.5,,,6000.0,3.0,50.0,0.833,,,,,,,,50.0,0.833,,50.0,0.833,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,FatToSlim,20,212,Beauty/Fashion,1,0.0,1.0,0,Middle,Bangalore,Karnataka,,14.0,,,,20.0,1.0,2000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,20.0,0,Female Only
+2,CheeseCake&Co.,21,213,Food and Beverage,2,1.0,1.0,1,Middle,Delhi,Delhi,,194.0,,,,100.0,2.0,5000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,1,Mixed Team
+2,Dabble,21,214,Manufacturing,2,0.0,2.0,0,Middle,Bangalore,Karnataka,33.0,8.7,75.0,,,50.0,10.0,500.0,1,1.0,15.0,10.0,35.0,0.0,150.0,1.0,,,,,,,,,,15.0,10.0,35.0,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,35.0,1,Female Only
+2,CloudTailor,21,215,Business Services,3,2.0,1.0,1,Middle,"Bangalore,Hyderabad","Karnataka,Telangana",,34.0,,,,100.0,1.4,7142.857143,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,0,Mixed Team
+2,BeUnic,21,216,Business Services,3,1.0,1.0,0,Middle,Noida,Uttar Pradesh,50.0,6.0,,,,100.0,10.0,1000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,1,Mixed Team
+2,Broomees,22,217,Business Services,3,2.0,1.0,0,Middle,Delhi,Delhi,,,,,,80.0,2.0,4000.0,1,1.0,100.0,3.0,,,3333.333333,3.0,33.33,1.0,,,,,,,,33.33,1.0,,33.33,1.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-20.0,1,Mixed Team
+2,Ravel,22,218,Beauty/Fashion,1,1.0,0.0,0,Middle,Amaravati,Maharashtra,,40.0,,,,75.0,2.5,3000.0,1,1.0,75.0,10.0,,,750.0,1.0,,,,,,,75.0,10.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,HoneyVeda,22,219,Food and Beverage,2,2.0,0.0,0,Middle,Ahmedabad,Gujarat,53.0,,20.0,,,75.0,7.5,1000.0,1,1.0,50.0,20.0,25.0,12.0,250.0,2.0,,,,25.0,10.0,12.5,25.0,10.0,12.5,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,25.0,1,Male Only
+2,PadCare,23,220,Manufacturing,1,1.0,0.0,0,Young,Pune,Maharashtra,,14.0,,,,50.0,2.0,2500.0,1,1.0,100.0,4.0,,,2500.0,4.0,25.0,1.0,,25.0,1.0,,25.0,1.0,,,,,25.0,1.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-50.0,1,Male Only
+2,SwadeshiBlessings,23,221,Lifestyle/Home,3,1.0,2.0,0,Middle,Udaipur,Rajasthan,120.0,28.0,60.0,,,50.0,5.0,1000.0,1,1.0,25.0,5.0,25.0,12.0,500.0,2.0,12.5,2.5,12.5,12.5,2.5,12.5,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,25.0,1,Mixed Team
+2,OLL,23,222,Technology/Software,1,1.0,0.0,0,Young,Mumbai,Maharashtra,,,,,,30.0,2.0,1500.0,1,1.0,30.0,5.0,,,600.0,2.0,,,,15.0,2.5,,,,,,,,15.0,2.5,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,Febris,23,223,Medical/Health,2,2.0,0.0,0,Middle,Ferozepur,Punjab,110.0,12.0,,20.0,,100.0,2.5,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,0,Male Only
+2,Geeani,24,224,Vehicles/Electrical Vehicles,3,2.0,1.0,0,Middle,Ahmedabad,Gujarat,,,,,,75.0,7.5,1000.0,1,1.0,100.0,10.0,,,1000.0,3.0,,,,33.33,3.33,,33.33,3.33,,33.33,3.33,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,-25.0,1,Mixed Team
+2,Amore,24,225,Food and Beverage,2,2.0,0.0,0,Middle,"Hyderabad,Mumbai","Telangana,Maharashtra",,,,,,75.0,4.0,1875.0,1,1.0,75.0,7.5,,,1000.0,1.0,,,,,,,75.0,7.5,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Male Only
+2,LeafyAffair,24,226,Beauty/Fashion,1,1.0,0.0,0,Middle,Bangalore,Karnataka,110.0,21.0,80.0,,,50.0,2.5,2000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,50.0,0,Male Only
+2,ScrapUncle,25,227,Green/CleanTech,1,1.0,0.0,0,Young,Delhi,Delhi,600.0,,25.0,,,60.0,3.0,2000.0,1,1.0,60.0,5.0,,,1200.0,1.0,,,,,,,,,,,,,,,,,,,60.0,5.0,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Male Only
+2,SharmaJiKiAata,25,228,Food and Beverage,2,1.0,1.0,0,Middle,Pune,Maharashtra,,,63.0,38.0,,40.0,10.0,400.0,1,1.0,40.0,20.0,,,200.0,1.0,,,,,,,40.0,20.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Mixed Team
+2,Manetain,25,229,Beauty/Fashion,2,0.0,2.0,0,Young,"Kochi,Mumbai","Kerala,Maharashtra",100.0,12.0,60.0,,,75.0,2.5,3000.0,1,1.0,75.0,10.0,,,750.0,1.0,,,,,,,,,,75.0,10.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Female Only
+2,GavinParis,26,230,Beauty/Fashion,2,2.0,0.0,0,Young,Kolkata,West Bengal,114.0,,60.0,,,50.0,5.0,1000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,50.0,1,Male Only
+2,UnStop,26,231,Technology/Software,1,1.0,0.0,0,Middle,Delhi,Delhi,1600.0,,90.0,,,100.0,1.0,10000.0,1,1.0,200.0,4.0,,,5000.0,4.0,50.0,1.0,,,,,50.0,1.0,,50.0,1.0,,,,,,,,50.0,1.0,,,,,1.0,1.0,1.0,1.0,,,1.0,-100.0,1,Male Only
+2,BlueTea,26,232,Food and Beverage,2,2.0,0.0,0,Middle,"Faridabad,Kolkata","Haryana,West Bengal",1000.0,,,19.0,,75.0,1.0,7500.0,1,1.0,50.0,3.0,25.0,12.0,1666.666667,1.0,,,,,,,,,,50.0,3.0,25.0,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,25.0,1,Male Only
+2,TheGreenSnack,27,233,Food and Beverage,2,1.0,1.0,1,Middle,Mumbai,Maharashtra,,25.0,,,,100.0,2.0,5000.0,1,1.0,100.0,8.0,,,1250.0,1.0,,,,100.0,8.0,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Mixed Team
+2,HobbyIndia,27,234,Lifestyle/Home,3,1.0,2.0,1,Young,Surat,Gujarat,117.0,,,,,50.0,3.0,1666.666667,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,50.0,1,Mixed Team
+2,Flhexible,27,235,Lifestyle/Home,2,1.0,1.0,1,Middle,Jaipur,Rajasthan,16.0,3.5,40.0,25.0,,50.0,7.5,666.6666667,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,50.0,0,Mixed Team
+2,UpThrust,27,236,Fitness/Sports/Outdoors,2,2.0,0.0,0,Young,Mumbai,Maharashtra,300.0,33.0,,30.0,,75.0,3.0,2500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,75.0,0,Male Only
+2,Zoff,28,237,Food and Beverage,2,2.0,0.0,0,Middle,Raipur,Chhattisgarh,,700.0,,,,100.0,0.5,20000.0,1,1.0,100.0,1.25,,,8000.0,1.0,,,,,,,,,,100.0,1.25,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Male Only
+2,DesiToys,28,238,Manufacturing,1,0.0,1.0,0,Middle,Mumbai,Maharashtra,115.0,20.0,50.0,18.0,,50.0,3.0,1666.666667,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,50.0,1,Female Only
+2,CloudWorx,28,239,Technology/Software,1,1.0,0.0,0,Middle,Bangalore,Karnataka,,14.0,,,,40.0,2.0,2000.0,1,1.0,40.0,3.2,,,1250.0,2.0,20.0,1.6,,,,,20.0,1.6,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Male Only
+2,Mahantam,29,240,Manufacturing,2,2.0,0.0,0,Young,Banaskantha,Gujarat,,,,,,30.0,10.0,300.0,1,1.0,30.0,20.0,,,150.0,5.0,6.0,4.0,,6.0,4.0,,6.0,4.0,,6.0,4.0,,6.0,4.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,MindPeers,29,241,Medical/Health,2,1.0,1.0,0,Middle,Delhi,Delhi,,,,,,53.0,1.0,5300.0,1,1.0,106.0,2.0,,,5300.0,4.0,17.66,0.33,,17.66,0.33,,,,,17.66,0.33,,53.0,1.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-53.0,1,Mixed Team
+2,Barosi,29,242,Food and Beverage,1,1.0,0.0,0,Middle,Pataudi,Haryana,,42.0,40.0,,,50.0,2.0,2500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,0,Male Only
+2,Daryaganj,30,243,Food and Beverage,3,3.0,0.0,0,Middle,Delhi,Delhi,,300.0,,,,90.0,0.5,18000.0,1,1.0,90.0,1.0,,,9000.0,1.0,,,,,,,,,,90.0,1.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,DhruvVidyut,30,244,Vehicles/Electrical Vehicles,1,1.0,0.0,0,Middle,Delhi,Delhi,,,,,,0.0,0.5,0.0,1,1.0,0.0,0.5,,,0.0,3.0,,,,,,,0.0,0.166,,0.0,0.166,,0.0,0.166,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,CELLBELL,30,245,Lifestyle/Home,3,3.0,0.0,0,Middle,Ulhasnagar,Maharashtra,,400.0,52.0,,,90.0,1.5,6000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,90.0,0,Male Only
+2,Tipayi,31,246,Manufacturing,1,1.0,0.0,0,Young,Pune,Maharashtra,21.0,0.5,35.0,26.0,,50.0,10.0,500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,1,Male Only
+2,DigiQure,31,247,Medical/Health,2,2.0,0.0,0,Middle,Bhopal,Madhya Pradesh,,,,,,40.0,4.0,1000.0,1,1.0,40.0,10.0,,,400.0,1.0,40.0,10.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,Nirmalaya,31,248,Manufacturing,3,2.0,1.0,1,Middle,Delhi,Delhi,,80.0,,,,60.0,1.5,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,60.0,0,Mixed Team
+2,Pabiben,32,249,Beauty/Fashion,2,1.0,1.0,0,Middle,Ahmedabad,Gujarat,,,50.0,35.0,,50.0,5.0,1000.0,1,1.0,10.0,5.0,40.0,0.0,200.0,1.0,10.0,5.0,40.0,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,40.0,1,Mixed Team
+2,Homestrap,32,250,Lifestyle/Home,2,1.0,1.0,1,Middle,Indore,Madhya Pradesh,,,55.0,,,70.0,1.0,7000.0,1,1.0,50.0,7.0,20.0,10.0,714.2857143,1.0,,,,,,,50.0,7.0,20.0,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,20.0,1,Mixed Team
+2,uBreathe,32,251,Manufacturing,2,2.0,0.0,0,Middle,Gurgaon,Haryana,,,,,,150.0,7.5,2000.0,1,1.0,50.0,5.0,100.0,10.0,1000.0,1.0,50.0,5.0,100.0,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,1,Male Only
+2,Deyor,32,252,Technology/Software,2,2.0,0.0,0,Middle,Gurgaon,Haryana,,,25.0,5.0,,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,0,Male Only
+2,iMumz,33,253,Medical/Health,3,2.0,1.0,0,Middle,Bangalore,Karnataka,,,,,,70.0,1.0,7000.0,1,1.0,10.0,1.0,60.0,10.0,1000.0,1.0,,,,,,,,,,,,,10.0,1.0,60.0,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,60.0,1,Mixed Team
+2,TheHealthyBinge,33,254,Food and Beverage,2,2.0,0.0,0,Middle,Pune,Maharashtra,,11.0,,,,50.0,5.0,1000.0,1,1.0,50.0,5.0,,,1000.0,2.0,,,,,,,,,,25.0,2.5,,25.0,2.5,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,Freakins,33,255,Beauty/Fashion,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,,,63.0,,,70.0,1.0,7000.0,1,1.0,50.0,2.5,20.0,12.0,2000.0,1.0,,,,50.0,2.5,20.0,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,20.0,1,Male Only
+2,Perfora,34,256,Lifestyle/Home,2,2.0,0.0,0,Young,"Ballarpur,Karnal","Haryana,Maharashtra",,,57.0,,,80.0,1.0,8000.0,1,1.0,80.0,2.5,,,3200.0,3.0,26.66,0.833,,26.66,0.833,,,,,,,,26.66,0.833,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,MidNightAngelsByPC,34,257,Beauty/Fashion,2,0.0,2.0,0,Middle,Gurgaon,Haryana,180.0,,83.0,20.0,,75.0,6.0,1250.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,75.0,1,Female Only
+2,CureSee,34,258,Medical/Health,3,3.0,0.0,0,Middle,Gurgaon,Haryana,0.0,264.0,,,,40.0,5.0,800.0,1,1.0,50.0,10.0,,,500.0,1.0,,,,,,,,,,,,,50.0,10.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-10.0,1,Male Only
+2,MeduLance,35,259,Medical/Health,2,2.0,0.0,0,Middle,Delhi,Delhi,240.0,,,24.0,,200.0,1.0,20000.0,1,1.0,200.0,2.0,,,10000.0,3.0,66.66,0.666,,,,,,,,66.66,0.666,,66.66,0.666,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,Cakelicious,35,260,Food and Beverage,2,0.0,2.0,0,Middle,Kolkata,West Bengal,,3.0,60.0,40.0,,25.0,5.0,500.0,1,1.0,25.0,20.0,,,125.0,1.0,,,,,,,,,,,,,,,,,,,25.0,20.0,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Female Only
+2,Bowled.io,35,261,Fitness/Sports/Outdoors,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,,,,,,80.0,1.0,8000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,80.0,0,Male Only
+2,Toyshine,35,262,Manufacturing,1,1.0,0.0,0,Middle,Jalandhar,Punjab,4500.0,450.0,,15.0,,125.0,0.5,25000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,125.0,0,Male Only
+2,neuphony,36,263,Medical/Health,2,1.0,1.0,1,Young,Noida,Uttar Pradesh,,,,,,100.0,2.0,5000.0,1,1.0,100.0,5.4,,,1851.851852,2.0,,,,,,,,,,50.0,2.7,,50.0,2.7,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,Amrutam,36,264,Food and Beverage,3,2.0,1.0,0,Middle,Gwalior,Madhya Pradesh,110.0,,,,,50.0,2.0,2500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,0,Mixed Team
+2,HoloKitab,36,265,Technology/Software,2,2.0,0.0,0,Middle,Jalandhar,Punjab,0.0,,,,,45.0,10.0,450.0,1,1.0,45.0,25.0,,,180.0,1.0,45.0,25.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,Zoe,37,266,Food and Beverage,2,1.0,1.0,1,Middle,Gurgaon,Haryana,120.0,,,,,75.0,5.0,1500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,75.0,0,Mixed Team
+2,Hornback,37,267,Vehicles/Electrical Vehicles,2,2.0,0.0,0,Middle,Hyderabad,Telangana,,,,,,50.0,1.0,5000.0,1,1.0,50.0,2.5,,,2000.0,1.0,,,,,,,,,,,,,,,,,,,50.0,2.5,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,Malaki,37,268,Food and Beverage,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,270.0,42.0,56.0,13.0,,50.0,1.0,5000.0,1,1.0,50.0,3.0,,,1666.666667,2.0,,,,,,,,,,25.0,1.5,,25.0,1.5,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,nanoclean,37,269,Manufacturing,1,1.0,0.0,0,Middle,Bikaner,Rajasthan,110.0,5.0,,,,80.0,2.0,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,80.0,0,Male Only
+2,DesmondJi,38,270,Liquor/Alcohol,2,2.0,0.0,0,Middle,Goa,Goa,1200.0,125.0,,,,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,100.0,0,Male Only
+2,Cremeitalia,38,271,Food and Beverage,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,,62.0,,,,90.0,1.5,6000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,90.0,0,Male Only
+2,nawgati,38,272,Business Services,3,3.0,0.0,0,Young,Noida,Uttar Pradesh,,,,,,67.0,2.0,3350.0,1,1.0,67.0,3.0,,,2233.333333,2.0,,,,,,,,,,33.5,1.5,,,,,,,,33.5,1.5,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Male Only
+2,Swytchd,38,273,Vehicles/Electrical Vehicles,1,1.0,0.0,0,Middle,Bangalore,Karnataka,,,,,,50.0,3.0,1666.666667,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,50.0,0,Male Only
+2,GladFul,39,274,Food and Beverage,2,1.0,1.0,0,Middle,Jaipur,Rajasthan,,24.0,,,,50.0,2.0,2500.0,1,1.0,50.0,3.5,,,1428.571429,3.0,16.66,1.1666,,,,,,,,16.66,1.1666,,,,,,,,16.66,1.1666,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Mixed Team
+2,Pharmallama,39,275,Medical/Health,3,3.0,0.0,0,Middle,Bangalore,Karnataka,,24.0,,,,100.0,1.5,6666.666667,1,1.0,200.0,5.0,,,4000.0,5.0,40.0,1.0,,,,,40.0,1.0,,40.0,1.0,,40.0,1.0,,,,,40.0,1.0,,,,,1.0,,1.0,1.0,1.0,,1.0,-100.0,1,Male Only
+2,CraveRajaFoods,39,276,Food and Beverage,2,2.0,0.0,0,Middle,Kolkata,West Bengal,256.0,20.0,70.0,3.0,,65.0,3.0,2166.666667,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,65.0,0,Male Only
+2,VAPerfume,39,277,Lifestyle/Home,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,,,56.0,35.0,,100.0,10.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,100.0,0,Male Only
+2,Hood,40,278,Technology/Software,3,3.0,0.0,0,Middle,Gurgaon,Haryana,0.0,,,,,120.0,0.2,60000.0,1,1.0,60.0,0.54,60.0,12.0,11111.11111,2.0,,,,,,,,,,30.0,0.27,30.0,30.0,0.27,30.0,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,60.0,1,Male Only
+2,TwistingScoops,40,279,Food and Beverage,2,2.0,0.0,0,Young,Delhi,Delhi,,,,40.0,,100.0,2.5,4000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,100.0,1,Male Only
+2,GROWiT,40,280,Agriculture,2,2.0,0.0,0,Middle,Surat,Gujarat,,,22.0,,,100.0,1.0,10000.0,1,1.0,50.0,1.0,50.0,10.0,5000.0,2.0,25.0,0.5,25.0,,,,,,,,,,25.0,0.5,25.0,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,50.0,1,Male Only
+2,Makino,41,281,Food and Beverage,4,4.0,0.0,0,Young,Himmatnagar,Gujarat,,2.5,40.0,,,200.0,2.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,200.0,0,Male Only
+2,Trunome,41,282,Medical/Health,2,2.0,0.0,0,Middle,Chennai,Tamil Nadu,,,,,,150.0,1.0,15000.0,1,1.0,150.0,2.0,,,7500.0,4.0,,,,37.5,0.5,,37.5,0.5,,37.5,0.5,,37.5,0.5,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,Wol3D,41,283,Manufacturing,4,2.0,2.0,1,Middle,Mumbai,Maharashtra,,,30.0,,,150.0,1.0,15000.0,1,1.0,80.0,2.0,70.0,,4000.0,1.0,,,,,,,,,,80.0,2.0,70.0,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,70.0,1,Mixed Team
+2,What'sUpWellness,41,284,Food and Beverage,2,1.0,1.0,0,Middle,Kolkata,West Bengal,,30.0,,,,50.0,3.0,1666.666667,1,1.0,60.0,4.76,,,1260.504202,3.0,,,,20.0,1.586,,20.0,1.586,,20.0,1.586,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-10.0,1,Mixed Team
+2,ProostBeer,42,285,Food and Beverage,2,2.0,0.0,0,Middle,Delhi,Delhi,,,,,,100.0,0.75,13333.33333,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,100.0,0,Male Only
+2,DrCubes,42,286,Food and Beverage,2,2.0,0.0,0,Middle,Bangalore,Karnataka,75.0,,45.0,35.0,,80.0,15.0,533.3333333,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,80.0,0,Male Only
+2,MetroRide,42,287,Vehicles/Electrical Vehicles,2,2.0,0.0,0,Middle,Bangalore,Karnataka,54.0,25.0,,,,75.0,1.0,7500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,75.0,0,Male Only
+2,Conker,42,288,Technology/Software,1,1.0,0.0,0,Middle,Bangalore,Karnataka,120.0,22.0,50.0,8.0,,40.0,1.0,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,40.0,0,Male Only
+2,WTF,43,289,Food and Beverage,1,1.0,0.0,0,Middle,Kolkata,West Bengal,,,,,,75.0,5.0,1500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,75.0,0,Male Only
+2,funngro,43,290,Technology/Software,3,1.0,2.0,1,Middle,Mumbai,Maharashtra,,,,,,50.0,1.25,4000.0,1,1.0,50.0,4.16,,,1201.923077,2.0,25.0,2.08,,,,,,,,,,,,,,,,,25.0,2.08,,,,,1.0,,1.0,1.0,1.0,,1.0,0.0,1,Mixed Team
+2,Aadvik,43,291,Food and Beverage,2,2.0,0.0,0,Middle,Delhi,Delhi,720.0,50.0,,,,60.0,1.5,4000.0,1,1.0,15.0,1.5,45.0,12.0,1000.0,1.0,,,,,,,,,,,,,,,,,,,15.0,1.5,45.0,,,,1.0,,1.0,1.0,1.0,,1.0,45.0,1,Male Only
+2,oyehappy,43,292,Business Services,2,2.0,0.0,0,Middle,Hyderabad,Telangana,1005.0,80.0,80.0,,,50.0,1.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,1.0,50.0,0,Male Only
+2,HealthyMaster,44,293,Food and Beverage,3,1.0,2.0,1,Middle,Bangalore,Karnataka,,20.0,45.0,,,50.0,2.0,2500.0,1,1.0,50.0,6.5,,,769.2307692,1.0,,,,50.0,6.5,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+2,Kitsons,44,294,Lifestyle/Home,3,3.0,0.0,0,Middle,Hyderabad,Telangana,,,,,,1000.0,10.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,1000.0,0,Male Only
+2,LondonBubble,44,295,Food and Beverage,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,,,,,,75.0,5.0,1500.0,1,1.0,75.0,15.0,,,500.0,1.0,75.0,15.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,WaggyZone,44,296,Animal/Pets,1,0.0,1.0,0,Middle,Mumbai,Maharashtra,0.0,1.0,60.0,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,0,Female Only
+2,NutriCook,45,297,Food and Beverage,2,1.0,1.0,0,Middle,"Bangalore,Punganur","Karnataka,Andhra Pradesh",13.0,,,,,100.0,2.0,5000.0,1,1.0,50.0,10.0,50.0,12.0,500.0,1.0,,,,50.0,10.0,50.0,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,1,Mixed Team
+2,Subhag,45,298,Medical/Health,3,3.0,0.0,0,Middle,"Jhumri Telaiya,Raipur","Jharkhand,Chhattisgarh",,0.0,,,,50.0,1.0,5000.0,1,1.0,20.0,1.0,30.0,10.0,2000.0,1.0,20.0,1.0,30.0,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,30.0,1,Male Only
+2,SinghStyled,45,299,Beauty/Fashion,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,,7.5,,,,50.0,5.0,1000.0,1,1.0,50.0,10.0,,,500.0,1.0,,,,,,,,,,,,,50.0,10.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,ZSportsTech,46,300,Fitness/Sports/Outdoors,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,31.0,,,,,60.0,2.0,3000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,60.0,0,Male Only
+2,ThePlatedProject,46,301,Business Services,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,,,,,,75.0,2.0,3750.0,1,1.0,75.0,3.75,,,2000.0,3.0,25.0,1.25,,25.0,1.25,,,,,25.0,1.25,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+2,VsnapU,46,302,Business Services,4,4.0,0.0,0,Middle,Goa,Goa,,15.0,,,,50.0,1.5,3333.333333,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,0,Male Only
+2,TheHealthyFactory,46,303,Food and Beverage,2,2.0,0.0,0,Young,Mumbai,Maharashtra,,,56.0,,,75.0,2.1,3571.428571,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,75.0,0,Male Only
+2,Brevistay,47,304,Business Services,5,5.0,0.0,0,Young,"Dehradun,Nainital,Lucknow","Uttarakhand,Uttar Pradesh",,42.0,,,,100.0,1.66,6024.096386,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,100.0,0,Male Only
+2,SoulUp,47,305,Business Services,2,0.0,2.0,0,Middle,Bangalore,Karnataka,,,,,,50.0,3.0,1666.666667,1,1.0,50.0,5.0,,,1000.0,1.0,50.0,5.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Female Only
+2,TheBigBookBox ChapterOneBooks,47,306,Lifestyle/Home,2,1.0,1.0,0,Middle,Gopalganj,Bihar,140.0,,,,,50.0,8.0,625.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,50.0,0,Mixed Team
+2,Rubans,48,307,Beauty/Fashion,2,1.0,1.0,1,Middle,Bangalore,Karnataka,5100.0,,,,,150.0,0.5,30000.0,1,1.0,100.0,1.0,50.0,12.0,10000.0,3.0,33.33,0.333,16.66,33.33,0.333,16.66,,,,33.33,0.333,16.66,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,1.0,50.0,1,Mixed Team
+2,SameNotification,48,308,Technology/Software,1,1.0,0.0,0,Middle,"Ahmedabad,Mirzapur","Gujarat,Uttar Pradesh",,,,,,25.0,15.0,166.6666667,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,1.0,25.0,0,Male Only
+2,BottomLineSprays,48,309,Lifestyle/Home,2,1.0,1.0,1,Middle,Ahmedabad,Gujarat,,2.0,,,,35.0,5.0,700.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,1.0,35.0,0,Mixed Team
+2,LilGoodness,48,310,Food and Beverage,2,2.0,0.0,0,Middle,Bangalore,Karnataka,,145.0,65.0,,,100.0,1.0,10000.0,1,1.0,50.0,1.0,50.0,10.0,5000.0,1.0,,,,,,,,,,,,,50.0,1.0,50.0,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,1.0,50.0,1,Male Only
+2,ForeverModest,49,311,Beauty/Fashion,1,0.0,1.0,0,Young,Aurangabad,Maharashtra,,4.2,,,,20.0,10.0,200.0,1,1.0,20.0,20.0,,,100.0,4.0,5.0,5.0,,5.0,5.0,,5.0,5.0,,,,,,,,,,,5.0,5.0,,,,,1.0,1.0,1.0,1.0,1.0,,1.0,0.0,1,Female Only
+2,Sahayatha,49,312,Medical/Health,1,0.0,1.0,0,Young,Coimbatore,Tamil Nadu,,,,,,100.0,10.0,1000.0,1,1.0,100.0,10.0,,,1000.0,5.0,20.0,2.0,,,,,20.0,2.0,,20.0,2.0,,20.0,2.0,,,,,20.0,2.0,,,,,1.0,1.0,1.0,1.0,1.0,,1.0,0.0,1,Female Only
+2,WickedGud,49,313,Food and Beverage,3,3.0,0.0,0,Middle,Mumbai,Maharashtra,,,,,,50.0,1.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,1.0,50.0,0,Male Only
+2,maisha,49,314,Beauty/Fashion,3,2.0,1.0,0,Middle,Ahmedabad,Gujarat,,,,,,75.0,3.0,2500.0,1,1.0,10.0,1.0,65.0,18.0,1000.0,1.0,,,,,,,,,,,,,,,,,,,10.0,1.0,65.0,,,,1.0,1.0,1.0,1.0,1.0,,1.0,65.0,1,Mixed Team
+2,NishHair,50,315,Beauty/Fashion,1,0.0,1.0,0,Middle,Mumbai,Maharashtra,670.0,80.0,,30.0,,100.0,2.0,5000.0,1,1.0,100.0,2.0,,,5000.0,1.0,,,,,,,,,,,,,,,,,,,100.0,2.0,,,,,1.0,1.0,1.0,1.0,1.0,,1.0,0.0,1,Female Only
+2,MYBYK,50,316,Vehicles/Electrical Vehicles,1,1.0,0.0,0,Middle,Ahmedabad,Gujarat,,,,,,200.0,1.0,20000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,1.0,200.0,0,Male Only
+2,GODESi,51,317,Food and Beverage,2,1.0,1.0,0,Middle,Bangalore,Karnataka,,270.0,,,,90.0,0.5,18000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,,,1.0,90.0,1,Mixed Team
+2,TAC,51,318,Beauty/Fashion,2,1.0,1.0,1,Middle,Mumbai,Maharashtra,,,,,,150.0,0.5,30000.0,1,1.0,81.0,1.0,69.0,12.0,8100.0,2.0,,,,,,,,,,40.5,0.5,34.5,,,,,,,,,,40.5,0.5,34.5,1.0,1.0,,1.0,,,1.0,69.0,1,Mixed Team
+2,Naara-Aaba,51,319,Liquor/Alcohol,2,1.0,1.0,1,Middle,Ziro,Arunachal Pradesh,,,50.0,18.0,,75.0,2.5,3000.0,1,1.0,50.0,5.0,25.0,10.0,1000.0,2.0,,,,25.0,2.5,12.5,,,,,,,,,,,,,,,,25.0,2.5,12.5,1.0,1.0,,1.0,,,1.0,25.0,1,Mixed Team
+2,StyloBug,51,320,Beauty/Fashion,2,1.0,1.0,0,Middle,Delhi,Delhi,1400.0,46.0,,18.0,,80.0,2.0,4000.0,1,1.0,80.0,10.0,,,800.0,1.0,,,,,,,,,,,,,,,,,,,80.0,10.0,,,,,1.0,1.0,,1.0,,,1.0,0.0,1,Mixed Team
+2,ZenOnco,0,321,Medical/Health,2,1.0,1.0,0,Middle,Jodhpur,Rajasthan,,21.0,,,,100.0,1.0,10000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,,,1.0,100.0,1,Mixed Team
+3,HonestHome,1,322,Green/CleanTech,1,1.0,0.0,0,Middle,Dhampur,Uttar Pradesh,1400.0,142.0,,5.0,,100.0,2.0,5000.0,1,1.0,100.0,3.0,,,3333.333333,1.0,,,,,,,,,,,,,,,,,,,100.0,3.0,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Male Only
+3,AdilQadri,1,323,Beauty/Fashion,1,1.0,0.0,0,Young,Bilimora,Gujarat,2070.0,600.0,70.0,,,100.0,0.5,20000.0,1,1.0,100.0,1.0,,,10000.0,1.0,,,,100.0,1.0,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Male Only
+3,ConsciousChemist,1,324,Beauty/Fashion,2,2.0,0.0,0,Middle,Jaipur,Rajasthan,450.0,85.0,,,,60.0,2.0,3000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,60.0,0,Male Only
+3,TheCinnamonKitchen,2,325,Food and Beverage,1,0.0,1.0,0,Middle,Chandigarh,Punjab,82.0,,,,,60.0,2.0,3000.0,1,1.0,60.0,5.0,,,1200.0,1.0,,,,,,,,,,60.0,5.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Female Only
+3,WtfGyms,2,326,Business Services,2,1.0,1.0,1,Middle,Noida,Uttar Pradesh,,65.0,,,,100.0,2.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,100.0,0,Mixed Team
+3,Intervue,2,327,Technology/Software,2,2.0,0.0,0,Young,"Ludhiana,Ghaziabad","Punjab,Uttar Pradesh",870.0,,,,,150.0,1.0,15000.0,1,1.0,150.0,2.0,,,7500.0,1.0,,,,,,,,,,150.0,2.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Male Only
+3,RodBez,3,328,Vehicles/Electrical Vehicles,2,2.0,0.0,0,Middle,Saharsa,Bihar,,6.0,,,,50.0,5.0,1000.0,1,1.0,20.0,5.0,30.0,12.0,400.0,2.0,,,,10.0,2.5,15.0,,,,,,,,,,10.0,2.5,15.0,,,,,,,,1.0,1.0,1.0,1.0,1.0,,30.0,1,Male Only
+3,Blix,3,329,Technology/Software,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,400.0,36.0,50.0,,,80.0,2.0,4000.0,1,1.0,80.0,4.0,,,2000.0,2.0,,,,,,,,,,40.0,2.0,,,,,40.0,2.0,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,0.0,1,Male Only
+3,Homversity,3,330,Technology/Software,1,1.0,0.0,0,Young,Ahmedabad,Gujarat,,100.0,,,,65.0,2.0,3250.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,65.0,0,Male Only
+3,TURMS,4,331,Beauty/Fashion,1,1.0,0.0,0,Old,Bangalore,Karnataka,70.0,86.0,,,,120.0,2.0,6000.0,1,1.0,120.0,4.0,,,3000.0,1.0,,,,,,,,,,,,,,,,,,,,,,120.0,4.0,,,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+3,mintree,4,332,Beauty/Fashion,1,0.0,1.0,0,Middle,Nagpur,Maharashtra,900.0,,,,,90.0,1.0,9000.0,1,1.0,90.0,1.5,,,6000.0,2.0,,,,,,,,,,,,,45.0,0.75,,,,,,,,45.0,0.75,,,1.0,1.0,1.0,1.0,,,0.0,1,Female Only
+3,80Wash,4,333,Manufacturing,3,3.0,0.0,0,Middle,Chandigarh,Punjab,,,,,,100.0,2.5,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,100.0,0,Male Only
+3,DilFoods,5,334,Food and Beverage,1,0.0,1.0,0,Middle,Ranchi,Jharkhand,700.0,,,,,50.0,0.5,10000.0,1,1.0,200.0,2.67,,,7490.636704,4.0,,,,50.0,0.667,,,,,,,,50.0,0.667,,50.0,0.6675,,,,,50.0,0.6675,,,1.0,,1.0,1.0,1.0,,-150.0,1,Female Only
+3,AIKavach/Panoplia,5,335,Technology/Software,1,0.0,1.0,0,Middle,Hyderabad,Telangana,,,,,,50.0,1.25,4000.0,1,1.0,100.0,2.5,,,4000.0,2.0,,,,,,,,,,50.0,1.25,,50.0,1.25,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,-50.0,1,Female Only
+3,Bartisans,5,336,Liquor/Alcohol,2,1.0,1.0,0,Middle,Mumbai,Maharashtra,143.0,35.0,70.0,,,100.0,2.5,4000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,100.0,1,Mixed Team
+3,Aretto,6,337,Manufacturing,1,1.0,0.0,0,Middle,Pune,Maharashtra,700.0,60.0,57.0,,5.0,80.0,1.0,8000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,80.0,0,Male Only
+3,Kalakaram,6,338,Manufacturing,1,1.0,0.0,0,Middle,Gurgaon,Haryana,500.0,50.0,,23.0,,50.0,2.5,2000.0,1,1.0,60.0,6.0,,,,3.0,20.0,2.0,,,,,20.0,2.0,,,,,20.0,2.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-10.0,1,Male Only
+3,NabhiSutra,6,339,Beauty/Fashion,2,1.0,1.0,0,Middle,Vadodara,Gujarat,450.0,50.0,,8.0,,60.0,3.0,2000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,60.0,0,Mixed Team
+3,Zorko,7,340,Food and Beverage,2,2.0,0.0,0,Young,Surat,Gujarat,3000.0,240.0,40.0,20.0,,150.0,1.0,15000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,150.0,1,Male Only
+3,Tramboo,7,341,Fitness/Sports/Outdoors,2,2.0,0.0,0,Young,Srinagar,Jammu & Kashmir,600.0,18.0,,25.0,,30.0,3.0,1000.0,1,1.0,30.0,4.0,,,750.0,2.0,,,,,,,,,,15.0,2.0,,15.0,2.0,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,0.0,1,Male Only
+3,WeHear,7,342,Medical/Health,2,2.0,0.0,0,Middle,Ahmedabad,Gujarat,282.0,93.0,,,,250.0,1.0,25000.0,1,1.0,250.0,1.0,,,25000.0,1.0,,,,,,,,,,,,,250.0,1.0,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,0.0,1,Male Only
+3,Tiggle,8,343,Food and Beverage,1,0.0,1.0,0,Young,Agra,Uttar Pradesh,150.0,12.0,,,,50.0,5.0,1000.0,1,1.0,50.0,20.0,,,250.0,2.0,,,,,,,,,,,,,25.0,10.0,,,,,25.0,10.0,,,,,1.0,,1.0,,1.0,,1.0,0.0,1,Female Only
+3,WYLDCard,8,344,Technology/Software,3,3.0,0.0,0,Middle,Mumbai,Maharashtra,,,,,,50.0,0.5,10000.0,1,1.0,75.0,1.5,,,5000.0,1.0,,,,,,,75.0,1.5,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,1.0,-25.0,1,Male Only
+3,upliance.ai,8,345,Lifestyle/Home,2,2.0,0.0,0,Middle,Bangalore,Karnataka,,,,,,100.0,1.0,10000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,1.0,100.0,1,Male Only
+3,PizzaGalleria,9,346,Food and Beverage,2,2.0,0.0,0,Middle,Gohana,Haryana,115.0,,,15.0,,100.0,2.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,100.0,0,Male Only
+3,AiCars,9,347,Vehicles/Electrical Vehicles,1,1.0,0.0,0,Young,Yavatmal,Maharashtra,,,,,,200.0,4.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,200.0,0,Male Only
+3,RooftopApp,9,348,Technology/Software,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,,,,,,200.0,4.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,200.0,0,Male Only
+3,GoenchiFeni,10,349,Liquor/Alcohol,2,1.0,1.0,0,Middle,Goa,Goa,,,42.0,,,100.0,5.0,2000.0,1,1.0,200.0,15.0,,,1333.333333,1.0,,,,,,,,,,,,,,,,,,,,,,200.0,15.0,,1.0,1.0,1.0,1.0,,,,-100.0,1,Mixed Team
+3,Arata,10,350,Beauty/Fashion,2,2.0,0.0,0,Middle,Delhi,Delhi,170.0,200.0,,5.0,,100.0,1.25,8000.0,1,1.0,100.0,1.33,,,7518.796992,2.0,50.0,0.665,,50.0,0.665,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Male Only
+3,Vecros,10,351,Technology/Software,2,1.0,1.0,0,Young,Delhi,Delhi,0.0,9.0,,,,100.0,2.5,4000.0,1,1.0,20.0,1.0,80.0,10.0,2000.0,1.0,,,,,,,,,,20.0,1.0,80.0,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,80.0,1,Mixed Team
+3,GudGum,11,352,Food and Beverage,2,2.0,0.0,0,Young,Bangalore,Karnataka,,,,,9.0,50.0,5.0,1000.0,1,1.0,80.0,10.0,,,800.0,4.0,,,,20.0,2.5,,20.0,2.5,,20.0,2.5,,,,,20.0,2.5,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,-30.0,1,Male Only
+3,EvaScalp,11,353,Medical/Health,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,59.0,10.0,85.0,,,30.0,1.2,2500.0,1,1.0,30.0,1.8,,,1666.666667,3.0,10.0,0.6,,,,,,,,10.0,0.6,,,,,10.0,0.6,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,0.0,1,Male Only
+3,Elitty,11,354,Beauty/Fashion,2,0.0,2.0,0,Middle,Gurgaon,Haryana,113.0,11.0,36.0,,,100.0,4.0,2500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,100.0,1,Female Only
+3,HoneyTwigs,12,355,Food and Beverage,3,3.0,0.0,0,Middle,Delhi,Delhi,400.0,35.0,,,,75.0,3.0,2500.0,1,1.0,75.0,3.0,,,2500.0,3.0,,,,,,,25.0,1.0,,,,,25.0,1.0,,25.0,1.0,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,0.0,1,Male Only
+3,Koparo,12,356,Food and Beverage,1,0.0,1.0,0,Middle,Delhi,Delhi,450.0,80.0,,,,70.0,1.0,7000.0,1,1.0,70.0,1.0,,,7000.0,2.0,,,,35.0,0.5,,,,,35.0,0.5,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,0.0,1,Female Only
+3,2Ballz,12,357,Beauty/Fashion,3,3.0,0.0,0,Middle,Indore,Madhya Pradesh,,164.0,,,,30.0,5.0,600.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,30.0,0,Male Only
+3,JewelBox,13,358,Beauty/Fashion,2,1.0,1.0,0,Middle,Kolkata,West Bengal,520.0,,,,,100.0,2.0,5000.0,1,1.0,200.0,6.0,,,3333.333333,5.0,,,,40.0,1.2,,,,,40.0,1.2,,40.0,1.2,,40.0,1.2,,,,,40.0,1.2,,,1.0,,1.0,1.0,1.0,,-100.0,1,Mixed Team
+3,DaakRoom,13,359,Business Services,2,0.0,2.0,0,Middle,Delhi,Delhi,90.0,,,,,36.0,4.0,900.0,1,1.0,36.0,6.0,,,600.0,1.0,,,,,,,,,,,,,,,,36.0,6.0,,,,,,,,,1.0,,1.0,1.0,1.0,,0.0,1,Female Only
+3,Nuvedo,13,360,Food and Beverage,2,1.0,1.0,1,Middle,Bangalore,Karnataka,25.0,,,,6.0,50.0,3.0,1666.666667,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,50.0,0,Mixed Team
+3,WALK,14,361,Medical/Health,1,1.0,0.0,0,Young,Mumbai,Maharashtra,,,,,,50.0,1.5,3333.333333,1,1.0,50.0,2.3,,,2173.913043,2.0,,,,,,,25.0,1.15,,25.0,1.15,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Male Only
+3,RajaRaniCoaching,14,362,Beauty/Fashion,2,1.0,1.0,1,Young,Surat,Gujarat,200.0,,,,,130.0,5.0,2600.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,130.0,1,Mixed Team
+3,DecodeAge,14,363,Medical/Health,3,3.0,0.0,0,Middle,Bangalore,Karnataka,1100.0,,70.0,,10.0,100.0,1.25,8000.0,1,1.0,100.0,2.25,,,4444.444444,1.0,,,,,,,100.0,2.25,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Male Only
+3,ALittleExtra,15,364,Beauty/Fashion,1,0.0,1.0,0,Middle,Guwahati,Assam,122.0,,,11.0,,48.0,6.0,800.0,1,1.0,60.0,7.5,,,800.0,2.0,,,,30.0,3.75,,30.0,3.75,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,-12.0,1,Female Only
+3,Assembly,15,365,Beauty/Fashion,2,2.0,0.0,0,Middle,Gurugram,Haryana,1150.0,,,,,85.0,1.0,8500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,85.0,1,Male Only
+3,NasherMiles,15,366,Beauty/Fashion,3,2.0,1.0,1,Middle,Mumbai,Maharashtra,5700.0,,,,,300.0,0.75,40000.0,1,1.0,300.0,1.5,,,20000.0,5.0,60.0,0.3,,60.0,0.3,,60.0,0.3,,60.0,0.3,,,,,60.0,0.3,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,0.0,1,Mixed Team
+3,AltCo,16,367,Food and Beverage,2,2.0,0.0,0,Middle,Bangalore,Karnataka,1000.0,110.0,,,,150.0,2.0,7500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,150.0,0,Male Only
+3,Without,16,368,Beauty/Fashion,1,1.0,0.0,0,Middle,Pune,Maharashtra,,,,,,75.0,1.0,7500.0,1,1.0,75.0,3.0,,,2500.0,2.0,,,,,,,,,,,,,37.5,1.5,,,,,,,,37.5,1.5,,,,1.0,1.0,1.0,,,0.0,1,Male Only
+3,Kibo,16,369,Technology/Software,2,1.0,1.0,1,Middle,"Faridabad,Ahmedabad","Haryana,Gujarat",135.0,,,30.0,,60.0,1.0,6000.0,1,1.0,60.0,6.0,,,1000.0,2.0,,,,,,,,,,,,,30.0,3.0,,,,,,,,30.0,3.0,,,,1.0,1.0,1.0,,,0.0,1,Mixed Team
+3,VOLD,17,370,Food and Beverage,1,1.0,0.0,0,Young,Ahmednagar,Maharashtra,,3.0,38.0,25.0,,50.0,2.0,2500.0,1,1.0,10.0,10.0,40.0,3.0,100.0,1.0,,,,,,,,,,10.0,10.0,40.0,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,40.0,1,Male Only
+3,Quirksmith,17,371,Beauty/Fashion,2,0.0,2.0,0,Middle,Agra,Uttar Pradesh,600.0,75.0,,4.0,,80.0,1.0,8000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,80.0,1,Female Only
+3,UrbanSpace,17,372,Lifestyle/Home,2,1.0,1.0,1,Middle,Ahmedabad,Gujarat,2050.0,800.0,,,1200.0,180.0,1.0,18000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,180.0,1,Mixed Team
+3,HyperLab,18,373,Fitness/Sports/Outdoors,3,3.0,0.0,0,Young,Ahmedabad,Gujarat,,,,,,10.0,1.0,1000.0,1,1.0,25.0,1.0,,,2500.0,1.0,,,,,,,,,,25.0,1.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,-15.0,1,Male Only
+3,EcoBiotraps,18,374,Green/CleanTech,3,2.0,1.0,0,Middle,"Ahmedabad,Pune","Gujarat,Maharashtra",84.0,8.0,25.0,4.0,,50.0,2.0,2500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,50.0,1,Mixed Team
+3,Hoora,18,375,Technology/Software,2,2.0,0.0,0,Middle,Nagpur,Maharashtra,,31.0,60.0,,,80.0,2.0,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,80.0,0,Male Only
+3,YesMadam,19,376,Beauty/Fashion,4,3.0,1.0,0,Middle,Delhi,Delhi,5000.0,,,,,150.0,0.5,30000.0,1,1.0,150.0,2.0,,,7500.0,4.0,,,,37.5,0.5,,,,,37.5,0.5,,37.5,0.5,,37.5,0.5,,,,,,,,,1.0,,1.0,1.0,1.0,,0.0,1,Mixed Team
+3,Zerodor,19,377,Lifestyle/Home,2,2.0,0.0,0,Middle,"Ahmedabad,Mumbai","Gujarat,Maharashtra",280.0,,,7.0,,100.0,3.0,3333.333333,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,100.0,1,Male Only
+3,ToffeeCoffeeRoasters,19,378,Food and Beverage,2,1.0,1.0,1,Middle,Bangalore,Karnataka,230.0,33.0,62.0,,,60.0,2.0,3000.0,1,1.0,35.0,2.33,25.0,10.0,1502.145923,1.0,,,,,,,,,,,,,,,,35.0,2.33,25.0,,,,,,,,1.0,,1.0,1.0,1.0,,25.0,1,Mixed Team
+3,PushSports,20,379,Fitness/Sports/Outdoors,2,2.0,0.0,0,Middle,Delhi,Delhi,900.0,50.0,,,,80.0,1.0,8000.0,1,1.0,80.0,4.0,,,2000.0,2.0,,,,40.0,2.0,,,,,,,,40.0,2.0,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+3,ORBO,20,380,Technology/Software,3,3.0,0.0,0,Middle,Mumbai,Maharashtra,,18.0,,,,100.0,0.75,13333.33333,1,1.0,100.0,1.0,,,10000.0,1.0,,,,100.0,1.0,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+3,CannazoIndia,20,381,Beauty/Fashion,3,2.0,1.0,0,Middle,Mumbai,Maharashtra,50.0,18.0,,,,150.0,5.0,3000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,150.0,1,Mixed Team
+3,Chefling,21,382,Food and Beverage,1,1.0,0.0,0,Young,Mumbai,Maharashtra,20.0,2.0,70.0,45.0,,40.0,10.0,400.0,1,1.0,40.0,16.0,,,250.0,4.0,10.0,4.0,,,,,,,,,,,10.0,4.0,,,,,10.0,4.0,,10.0,4.0,,1.0,,1.0,,1.0,,1.0,0.0,1,Male Only
+3,IntenseFocus,21,383,Beauty/Fashion,1,1.0,0.0,0,Middle,Unknown,Unknown,825.0,100.0,60.0,,,500.0,5.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,1.0,500.0,0,Male Only
+3,MilletAmma,21,384,Food and Beverage,2,1.0,1.0,1,Middle,Bangalore,Karnataka,220.0,33.0,,,,100.0,3.0,3333.333333,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,1.0,100.0,0,Mixed Team
+3,D'chica,22,385,Beauty/Fashion,2,0.0,2.0,0,Middle,Delhi,Delhi,1030.0,120.0,,,,80.0,1.0,8000.0,1,1.0,80.0,2.0,,,4000.0,2.0,40.0,1.0,,40.0,1.0,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Female Only
+3,Refit,22,386,Electronics,2,2.0,0.0,0,Middle,Delhi,Delhi,18700.0,3500.0,14.0,,,200.0,0.5,40000.0,1,1.0,200.0,1.0,,,20000.0,3.0,,,,66.66,0.33,,66.66,0.33,,,,,,,,,,,66.66,0.33,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Male Only
+3,HouseOfBeautyIndia,22,387,Beauty/Fashion,1,0.0,1.0,0,Middle,Delhi,Delhi,,40.0,,,,150.0,5.0,3000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,150.0,0,Female Only
+3,Artinci,23,388,Food and Beverage,2,1.0,1.0,1,Middle,Bangalore,Karnataka,440.0,33.0,62.0,,,50.0,1.75,2857.142857,1,1.0,50.0,5.0,,,1000.0,1.0,,,,50.0,5.0,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+3,TheRageRoom,23,389,Business Services,1,1.0,0.0,0,Middle,Hyderabad,Telangana,,,,,,20.0,30.0,66.66666667,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,20.0,0,Male Only
+3,Aastey,23,390,Beauty/Fashion,2,0.0,2.0,0,Middle,"Delhi,Mumbai","Delhi,Maharashtra",,150.0,,,,80.0,2.0,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,80.0,0,Female Only
+3,Matri,24,391,Medical/Health,2,2.0,0.0,0,Middle,Kolkata,West Bengal,,,,,,60.0,4.0,1500.0,1,1.0,60.0,4.0,,,1500.0,2.0,30.0,2.0,,,,,,,,30.0,2.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,0.0,1,Male Only
+3,Rubbabu,24,392,Manufacturing,3,1.0,2.0,1,Old,Delhi,Delhi,400.0,52.0,,,,200.0,5.0,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,200.0,0,Mixed Team
+3,GulaboJaipur,24,393,Beauty/Fashion,2,1.0,1.0,1,Middle,Jaipur,Rajasthan,450.0,72.0,,,,90.0,1.0,9000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,90.0,0,Mixed Team
+3,AristaVault,25,394,Manufacturing,2,1.0,1.0,0,Middle,Delhi,Delhi,360.0,65.0,,,,45.0,1.5,3000.0,1,1.0,20.0,1.0,25.0,18.0,2000.0,1.0,,,,,,,20.0,1.0,25.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,,25.0,1,Mixed Team
+3,ToHands,25,395,Technology/Software,3,3.0,0.0,0,Young,"Erode,Kanpur","Tamil Nadu,Uttar Pradesh",,,,,,55.0,1.0,5500.0,1,1.0,60.0,2.0,,,3000.0,2.0,,,,,,,,,,,,,,,,,,,,,,60.0,2.0,,,1.0,1.0,1.0,,,,-5.0,1,Male Only
+3,PlusGold,25,396,Technology/Software,2,2.0,0.0,0,Middle,Bangalore,Karnataka,,,,,,60.0,1.0,6000.0,1,1.0,60.0,1.5,,,4000.0,1.0,,,,,,,,,,,,,,,,,,,,,,60.0,1.5,,,1.0,1.0,1.0,,,,0.0,1,Male Only
+3,Aroleap,26,397,Medical/Health,3,3.0,0.0,0,Middle,Bangalore,Karnataka,100.0,,,,,100.0,2.5,4000.0,1,1.0,100.0,5.0,,,2000.0,4.0,,,,,,,25.0,1.25,,,,,25.0,1.25,,,,,25.0,1.25,,25.0,1.25,,1.0,,1.0,,1.0,,1.0,0.0,1,Male Only
+3,Cosmix,26,398,Medical/Health,2,1.0,1.0,1,Middle,Unknown,Unknown,750.0,,70.0,,25.0,100.0,1.0,10000.0,1,1.0,100.0,1.0,,,10000.0,1.0,100.0,1.0,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,1.0,0.0,1,Mixed Team
+3,Fabriclore,26,399,Beauty/Fashion,3,3.0,0.0,0,Middle,Jaipur,Rajasthan,1000.0,,,,,68.7,1.0,6870.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,1.0,68.7,0,Male Only
+3,PolishMePretty,27,400,Beauty/Fashion,1,0.0,1.0,0,Young,Pune,Maharashtra,,,,,,25.0,25.0,100.0,1,1.0,25.0,25.0,,,100.0,1.0,,,,,,,,,,,,,25.0,25.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Female Only
+3,GridMats,27,401,Manufacturing,2,2.0,0.0,0,Middle,Unknown,Unknown,450.0,,,,,500.0,2.0,25000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,500.0,0,Male Only
+3,UnclePetersPanCakes,27,402,Food and Beverage,2,2.0,0.0,0,Middle,"Kolkata,Varanasi","West Bengal,Uttar Pradesh",1400.0,210.0,,,,60.0,2.0,3000.0,1,1.0,60.0,3.0,,,2000.0,3.0,20.0,1.0,,20.0,1.0,,20.0,1.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+3,CreativeHatti,28,403,Business Services,5,3.0,2.0,1,Middle,Panchkula,Haryana,400.0,55.0,,,,60.0,2.0,3000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,60.0,0,Mixed Team
+3,CandidMen,28,404,Beauty/Fashion,2,1.0,1.0,0,Middle,Bangalore,Karnataka,210.0,,,,,60.0,2.0,3000.0,1,1.0,60.0,5.0,,,1200.0,2.0,,,,30.0,2.5,,,,,,,,,,,,,,30.0,2.5,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Mixed Team
+3,Flyrobe,28,405,Beauty/Fashion,1,0.0,1.0,0,Middle,Delhi,Delhi,290.0,63.0,,16.0,,50.0,1.0,5000.0,1,1.0,50.0,4.0,,,1250.0,1.0,,,,,,,,,,50.0,4.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Female Only
+3,WiseLife,29,406,Medical/Health,2,1.0,1.0,1,Middle,Gurugram,Haryana,400.0,100.0,,3.0,,60.0,2.0,3000.0,1,1.0,120.0,4.0,,,3000.0,4.0,30.0,1.0,,,,,30.0,1.0,,30.0,1.0,,,,,30.0,1.0,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,-60.0,1,Mixed Team
+3,Cervicheck,29,407,Medical/Health,2,1.0,1.0,1,Middle,Vadodara,Gujarat,,,,,,75.0,1.5,5000.0,1,1.0,75.0,5.0,,,1500.0,1.0,75.0,5.0,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,0.0,1,Mixed Team
+3,Eatverse,29,408,Food and Beverage,3,3.0,0.0,0,Middle,Kolkata,West Bengal,107.0,172.0,,,8.0,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,100.0,0,Male Only
+3,AvataarSkincare,30,409,Beauty/Fashion,1,0.0,1.0,0,Middle,Bhopal,Madhya Pradesh,,60.0,87.0,,,70.0,1.0,7000.0,1,1.0,35.0,0.5,35.0,14.0,7000.0,2.0,,,,,,,17.5,0.25,17.5,17.5,0.25,17.5,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,35.0,1,Female Only
+3,ChalteFirteMangalkaryalay,30,410,Business Services,3,2.0,1.0,1,Middle,Latur,Maharashtra,,,,,,200.0,10.0,2000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,200.0,0,Mixed Team
+3,KryzenBiotech,30,411,Agriculture,2,1.0,1.0,1,Middle,Pune,Maharashtra,225.0,,,,,75.0,3.0,2500.0,1,1.0,75.0,15.0,,,500.0,1.0,,,,,,,,,,,,,75.0,15.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+3,FOMO,31,412,Food and Beverage,2,2.0,0.0,0,Young,Bangalore,Karnataka,,3.4,50.0,,,35.0,4.0,875.0,1,1.0,35.0,6.0,,,583.3333333,2.0,,,,,,,17.5,3.0,,17.5,3.0,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,0.0,1,Male Only
+3,ModelVerse,31,413,Technology/Software,1,1.0,0.0,0,Young,Kozhikode,Kerala,,,,,,25.0,10.0,250.0,1,1.0,25.0,10.0,,,250.0,3.0,,,,,,,8.33,3.33,,,,,,,,8.33,3.33,,8.33,3.33,,,,,1.0,,1.0,1.0,,1.0,1.0,0.0,1,Male Only
+3,VikrantBikes,31,414,Vehicles/Electrical Vehicles,1,1.0,0.0,0,Young,Satara,Maharashtra,,,,,,30.0,5.0,600.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,30.0,0,Male Only
+3,TheShellHair,32,415,Beauty/Fashion,1,0.0,1.0,0,Young,Ajmer,Rajasthan,120.0,9.73,,35.0,,30.0,3.0,1000.0,1,1.0,30.0,3.0,,,1000.0,1.0,,,,,,,,,,30.0,3.0,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,0.0,1,Female Only
+3,Rize,32,416,Food and Beverage,2,2.0,0.0,0,Young,Gurgaon,Haryana,0.0,,,,,45.0,6.0,750.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,45.0,0,Male Only
+3,MEPACK,32,417,Business Services,2,2.0,0.0,0,Young,Delhi,Delhi,,,,,,7.0,10.0,70.0,1,1.0,7.0,10.0,,,70.0,2.0,,,,,,,,,,,,,,,,3.5,5.0,,3.5,5.0,,,,,1.0,,1.0,1.0,,1.0,1.0,0.0,1,Male Only
+3,BaccaBucci,33,418,Beauty/Fashion,2,2.0,0.0,0,Young,Delhi,Delhi,4700.0,,55.0,,,250.0,1.0,25000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,250.0,0,Male Only
+3,Vobble,33,419,Children/Education,2,0.0,2.0,0,Middle,Bangalore,Karnataka,,,,,,25.0,1.5,1666.666667,1,1.0,25.0,2.0,,,1250.0,1.0,25.0,2.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,0.0,1,Female Only
+3,BeUNatural,33,420,Beauty/Fashion,1,1.0,0.0,0,Middle,Delhi,Delhi,400.0,28.0,,25.0,,60.0,2.5,2400.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,60.0,0,Male Only
+3,Erotissch,34,421,Beauty/Fashion,2,0.0,2.0,0,Middle,Agra,Uttar Pradesh,380.0,,63.0,1.0,,75.0,3.0,2500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,75.0,0,Female Only
+3,Niblerzz,34,422,Food and Beverage,2,0.0,2.0,0,Middle,Mumbai,Maharashtra,16.0,5.5,,,,50.0,3.0,1666.666667,1,1.0,10.0,5.0,40.0,10.0,200.0,1.0,,,,,,,,,,10.0,5.0,40.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,40.0,1,Female Only
+3,Sorich,34,423,Food and Beverage,2,1.0,1.0,1,Middle,Delhi,Delhi,706.0,55.0,48.0,,67.0,90.0,2.5,3600.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,90.0,0,Mixed Team
+3,LittleBox,35,424,Beauty/Fashion,2,1.0,1.0,1,Middle,Guwahati,Assam,3600.0,200.0,50.0,,,75.0,1.0,7500.0,1,1.0,75.0,2.5,,,3000.0,5.0,15.0,0.5,,15.0,0.5,,15.0,0.5,,15.0,0.5,,,,,,,,15.0,0.5,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Mixed Team
+3,CremeCastle,35,425,Food and Beverage,2,1.0,1.0,1,Middle,Noida,Uttar Pradesh,720.0,,65.0,,,60.0,1.5,4000.0,1,1.0,60.0,2.5,,,2400.0,1.0,,,,,,,,,,,,,,,,,,,60.0,2.5,,,,,1.0,1.0,1.0,1.0,,,1.0,0.0,1,Mixed Team
+3,Namakwali,35,426,Food and Beverage,2,1.0,1.0,0,Middle,Unknown,Uttarakhand,38.0,3.0,,17.0,,50.0,5.0,1000.0,1,1.0,10.0,5.0,40.0,8.0,200.0,1.0,,,,,,,,,,,,,,,,,,,10.0,5.0,40.0,,,,1.0,1.0,1.0,1.0,,,1.0,40.0,1,Mixed Team
+3,KariboCosmetics,36,427,Beauty/Fashion,2,0.0,2.0,0,Young,Mumbai,Maharashtra,80.0,,60.0,50.0,,80.0,5.0,1600.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,80.0,0,Female Only
+3,Deeva,36,428,Beauty/Fashion,1,1.0,0.0,0,Middle,Bangana,Himachal Pradesh,700.0,58.0,60.0,,,200.0,4.0,5000.0,1,1.0,75.0,6.0,125.0,10.0,1250.0,3.0,,,,,,,,,,25.0,2.0,41.66,,,,25.0,2.0,41.66,,,,25.0,2.0,41.66,,1.0,,1.0,1.0,1.0,,125.0,1,Male Only
+3,DesignTemplate,36,429,Technology/Software,1,1.0,0.0,0,Middle,Bid,Maharashtra,160.0,16.0,,,,100.0,2.5,4000.0,1,1.0,100.0,10.0,,,1000.0,1.0,,,,,,,,,,100.0,10.0,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,0.0,1,Male Only
+3,Sama,37,430,Business Services,3,2.0,1.0,0,Middle,Delhi,"Delhi,Bihar,Kerala",640.0,100.0,,25.0,,100.0,1.0,10000.0,1,1.0,100.0,1.5,,,6666.666667,3.0,33.33,0.5,,,,,,,,33.33,0.5,,,,,33.33,0.5,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,0.0,1,Mixed Team
+3,GoldenFeathers,37,431,Manufacturing,3,2.0,1.0,0,Middle,Jaipur,Rajasthan,150.0,,,,386.0,500.0,5.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,500.0,0,Mixed Team
+3,Myracle.io,37,432,Technology/Software,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,,,,,,120.0,3.0,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,120.0,0,Male Only
+3,Cup-ji,38,433,Food and Beverage,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,62.0,3.5,40.0,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,50.0,0,Male Only
+3,AToddlerThing,38,434,Beauty/Fashion,2,1.0,1.0,0,Middle,Coimbatore,Tamil Nadu,478.0,73.0,52.0,,28.0,80.0,2.0,4000.0,1,1.0,40.0,2.0,40.0,,2000.0,1.0,,,,,,,,,,,,,,,,,,,40.0,2.0,40.0,,,,1.0,1.0,1.0,1.0,,,1.0,40.0,1,Mixed Team
+3,FlexifyMe,38,435,Medical/Health,2,2.0,0.0,0,Middle,Pune,Maharashtra,,33.0,60.0,,,100.0,2.0,5000.0,1,1.0,50.0,1.32,50.0,10.0,3787.878788,1.0,50.0,1.32,50.0,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,50.0,1,Male Only
+3,Dharaksha,39,436,Green/CleanTech,2,2.0,0.0,0,Middle,Faridabad,Haryana,,,,,,0.0125,1.0,1.25,1,1.0,0.0125,1.0,,,1.25,5.0,,,,0.0025,0.2,,0.0025,0.2,,0.0025,0.2,,0.0025,0.2,,0.0025,0.2,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,0.0,1,Male Only
+3,iDreamCareer,39,437,Technology/Software,2,2.0,0.0,0,Middle,"Delhi,Bangalore","Delhi,Karnataka",840.0,,,,,110.0,1.28,8593.75,1,1.0,60.0,1.0,50.0,8.0,6000.0,2.0,,,,,,,,,,30.0,0.5,25.0,,,,30.0,0.5,25.0,,,,,,,,1.0,1.0,1.0,1.0,1.0,,50.0,1,Male Only
+3,RockPaperRum,39,438,Liquor/Alcohol,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,,,,,,50.0,2.0,2500.0,1,1.0,20.0,1.0,30.0,10.0,2000.0,1.0,,,,20.0,1.0,30.0,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,30.0,1,Male Only
+3,Fit&Flex,40,439,Food and Beverage,1,1.0,0.0,0,Middle,Ahmedabad,Gujarat,460.0,,,8.0,35.0,100.0,3.0,3333.333333,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,100.0,1,Male Only
+3,Sukham,40,440,Medical/Health,4,3.0,1.0,1,Middle,Delhi,Delhi,47.0,21.0,,,1.0,100.0,3.33,3003.003003,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,100.0,0,Mixed Team
+3,Smotect,40,441,Medical/Health,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,281.0,100.0,80.0,,,100.0,1.0,10000.0,1,1.0,50.0,5.0,50.0,15.0,1000.0,1.0,,,,,,,50.0,5.0,50.0,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,50.0,1,Male Only
+3,Katidhan,41,442,Manufacturing,1,1.0,0.0,0,Middle,Bangalore,Karnataka,60.0,,50.0,30.0,,150.0,2.5,6000.0,1,1.0,75.0,5.0,75.0,10.0,1500.0,1.0,,,,,,,,,,,,,,,,75.0,5.0,75.0,,,,,,,1.0,1.0,1.0,1.0,,1.0,,75.0,1,Male Only
+3,NEMAAI,41,443,Technology/Software,1,0.0,1.0,0,Middle,Delhi,Delhi,,0.3,,,,80.0,5.0,1600.0,1,1.0,40.0,8.0,40.0,10.0,500.0,2.0,20.0,4.0,20.0,20.0,4.0,20.0,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,40.0,1,Female Only
+3,MaplePods,41,444,Business Services,1,1.0,0.0,0,Middle,Delhi,Delhi,,,,,,150.0,5.0,3000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,150.0,0,Male Only
+3,SpecOps,42,445,Others,1,1.0,0.0,0,Middle,Unknown,Unknown,626.0,70.0,20.0,8.0,,80.0,2.0,4000.0,1,1.0,40.0,2.0,40.0,12.0,2000.0,2.0,,,,,,,,,,20.0,1.0,20.0,,,,,,,20.0,1.0,20.0,,,,1.0,1.0,1.0,1.0,,,1.0,40.0,1,Male Only
+3,KaabilKids,42,446,Technology/Software,3,2.0,1.0,0,Middle,Noida,Uttar Pradesh,,29.0,,,,70.0,2.0,3500.0,1,1.0,50.0,2.5,20.0,12.0,2000.0,2.0,25.0,1.25,10.0,,,,,,,25.0,1.25,10.0,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,20.0,1,Mixed Team
+3,OddGiraffe,42,447,Lifestyle/Home,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,410.0,27.0,80.0,,,75.0,7.5,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,75.0,0,Male Only
+3,Nemocare,43,448,Medical/Health,2,1.0,1.0,0,Middle,"Hyderabad,Bangalore","Telangana,Karnataka",90.0,,66.0,,,100.0,2.5,4000.0,1,1.0,20.0,0.67,80.0,10.0,2985.074627,1.0,,,,,,,,,,20.0,0.67,80.0,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,,80.0,1,Mixed Team
+3,WhySoBlue,43,449,Beauty/Fashion,2,0.0,2.0,0,Middle,Mumbai,Maharashtra,300.0,,,10.0,,75.0,3.0,2500.0,1,1.0,40.0,3.0,35.0,10.0,1333.333333,1.0,,,,,,,,,,,,,,,,40.0,3.0,35.0,,,,,,,,1.0,,1.0,1.0,1.0,,35.0,1,Female Only
+3,CoratiaTechnologies,43,450,Technology/Software,2,2.0,0.0,0,Middle,Rourkela,Odisha,128.0,,,,,80.0,1.0,8000.0,1,1.0,80.0,1.0,,,8000.0,1.0,,,,,,,,,,,,,,,,80.0,1.0,,,,,,,,,1.0,,1.0,1.0,1.0,,0.0,1,Male Only
+3,Coolant,44,451,Manufacturing,1,1.0,0.0,0,Middle,Noida,Uttar Pradesh,110.0,,,,,90.0,1.0,9000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,90.0,0,Male Only
+3,Xmachines,44,452,Technology/Software,1,1.0,0.0,0,Middle,Hyderabad,Telangana,0.0,,,,,72.0,4.0,1800.0,1,1.0,72.0,4.0,,,1800.0,2.0,36.0,2.0,,,,,,,,,,,,,,36.0,2.0,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,0.0,1,Male Only
+3,Luvottica,44,453,Lifestyle/Home,1,1.0,0.0,0,Middle,Abohar,Punjab,100.0,,80.0,30.0,,200.0,10.0,2000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,1.0,,200.0,0,Male Only
+3,FarmDidi,45,454,Food and Beverage,3,1.0,2.0,0,Middle,"Amravati,Lucknow,Bahadurgarh","Maharashtra,Uttar Pradesh,Haryana",60.0,10.0,65.0,,,50.0,2.0,2500.0,1,1.0,100.0,10.0,,,1000.0,2.0,,,,50.0,5.0,,,,,,,,50.0,5.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-50.0,1,Mixed Team
+3,Popcorn,45,455,Food and Beverage,1,1.0,0.0,0,Middle,Delhi,Delhi,180.0,,65.0,15.0,,75.0,7.5,1000.0,1,1.0,75.0,15.0,,,500.0,1.0,75.0,15.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+3,Prorata,45,456,Business Services,1,1.0,0.0,0,Middle,Bangalore,Karnataka,0.0,,,,,100.0,2.0,5000.0,1,1.0,50.0,10.0,50.0,14.0,500.0,2.0,,,,,,,25.0,5.0,25.0,,,,25.0,5.0,25.0,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,1,Male Only
+3,Indigifts,46,457,Business Services,2,1.0,1.0,1,Middle,Jaipur,Rajasthan,740.0,76.0,75.0,,,50.0,2.0,2500.0,1,1.0,50.0,4.0,,,1250.0,2.0,,,,25.0,2.0,,,,,,,,,,,25.0,2.0,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,0.0,1,Mixed Team
+3,AlienVersions,46,458,Vehicles/Electrical Vehicles,2,2.0,0.0,0,Young,"Itanagar,Dehradun","Arunachal Pradesh,Uttarakhand",0.0,,,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,50.0,0,Male Only
+3,Rocca,46,459,Food and Beverage,2,1.0,1.0,0,Young,Nagpur,Maharashtra,250.0,9.5,60.0,,,60.0,4.0,1500.0,1,1.0,30.0,2.5,30.0,9.0,1200.0,1.0,,,,,,,,,,,,,,,,30.0,2.5,30.0,,,,,,,,1.0,1.0,1.0,1.0,1.0,,30.0,1,Mixed Team
+3,KikoLive,47,460,Technology/Software,3,2.0,1.0,1,Middle,Mumbai,Maharashtra,25.0,3.0,,,,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,100.0,0,Mixed Team
+3,Melooha,47,461,Others,3,2.0,1.0,0,Middle,Bangalore,Karnataka,0.0,,,,,80.0,2.0,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,80.0,0,Mixed Team
+3,FUTRStudios,47,462,Technology/Software,2,2.0,0.0,0,Middle,"Chandigarh,Ahmedabad","Punjab,Gujarat",46.0,,,,,100.0,2.5,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,100.0,0,Male Only
+3,Allter,48,463,Lifestyle/Home,1,0.0,1.0,0,Middle,Delhi,Delhi,1000.0,,,,,100.0,2.5,4000.0,1,1.0,100.0,4.0,,,2500.0,3.0,,,,,,,33.33,1.33,,33.33,1.33,,,,,33.33,1.33,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,0.0,1,Female Only
+3,FirstBudOrganics,48,464,Food and Beverage,2,1.0,1.0,0,Middle,Deoghar,Jharkhand,150.0,22.0,,,20.0,50.0,7.0,714.2857143,1,1.0,50.0,10.0,,,500.0,1.0,,,,,,,,,,,,,,,,50.0,10.0,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,0.0,1,Mixed Team
+3,Shararat,48,465,Lifestyle/Home,2,1.0,1.0,1,Middle,Noida,Uttar Pradesh,330.0,27.0,,,,60.0,7.0,857.1428571,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,1.0,60.0,0,Mixed Team
+3,Competishun,49,466,Children/Education,3,3.0,0.0,0,Middle,Jaipur,Rajasthan,1025.0,,,,,200.0,1.0,20000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,200.0,0,Male Only
+3,BombayClosetCleanse,49,467,Beauty/Fashion,2,0.0,2.0,0,Young,Mumbai,Maharashtra,190.0,20.0,,15.0,,100.0,2.5,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,100.0,0,Female Only
+3,KioskKaffee,49,468,Food and Beverage,3,3.0,0.0,0,Middle,Pune,Maharashtra,840.0,,,9.0,,90.0,3.0,3000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,90.0,0,Male Only
+3,NeonAttack,50,469,Lifestyle/Home,2,2.0,0.0,0,Young,Hyderabad,Telangana,1000.0,63.0,,15.0,,75.0,3.0,2500.0,1,1.0,50.0,2.0,25.0,,2500.0,2.0,25.0,1.0,12.5,,,,,,,25.0,1.0,12.5,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,25.0,1,Male Only
+3,PTal,50,470,Lifestyle/Home,3,2.0,1.0,0,Young,Amritsar,Punjab,398.0,,,,,50.0,1.0,5000.0,1,1.0,100.0,3.2,,,3125.0,5.0,20.0,0.64,,20.0,0.64,,20.0,0.64,,20.0,0.64,,,,,,,,20.0,0.64,,,,,1.0,1.0,1.0,1.0,,,1.0,-50.0,1,Mixed Team
+3,RoadPilot,50,471,Technology/Software,2,1.0,1.0,0,Middle,Lucknow,Uttar Pradesh,,,,,,80.0,5.0,1600.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,1.0,80.0,0,Mixed Team
+3,SmartMop,51,472,Lifestyle/Home,2,2.0,0.0,0,Young,Mysuru,Karnataka,,,,,,15.0,1.0,1500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,15.0,0,Male Only
+3,Lea,51,473,Beauty/Fashion,2,0.0,2.0,0,Middle,Noida,Uttar Pradesh,300.0,60.0,80.0,,,100.0,2.0,5000.0,1,1.0,100.0,4.0,,,2500.0,4.0,25.0,1.0,,25.0,1.0,,25.0,1.0,,,,,,,,,,,,,,25.0,1.0,,1.0,1.0,1.0,1.0,,,,0.0,1,Female Only
+3,$KrishnaRama,51,474,Entertainment,2,2.0,0.0,0,Middle,Hyderabad,Telangana,,,,,,200.0,30.0,666.6666667,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,200.0,0,Male Only
+3,Rentit4me,51,475,Business Services,3,1.0,2.0,1,Middle,Gurugram,Haryana,142.0,23.0,36.0,12.0,,150.0,5.0,3000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,,150.0,0,Mixed Team
+3,CoolTheGlobe,52,476,Green/CleanTech,1,0.0,1.0,0,Middle,Pune,Maharashtra,0.0,,,,,25.0,5.0,500.0,1,1.0,25.0,8.0,,,312.5,2.0,,,,,,,,,,12.5,4.0,,,,,,,,,,,12.5,4.0,,1.0,,1.0,1.0,,,,0.0,1,Female Only
+3,Canvaloop,52,477,Green/CleanTech,2,1.0,1.0,1,Middle,Surat,Gujarat,320.0,120.0,,,,100.0,1.33,7518.796992,1,1.0,200.0,4.0,,,5000.0,5.0,40.0,0.8,,,,,40.0,0.8,,40.0,0.8,,,,,,,,,,,80.0,1.6,,1.0,,1.0,1.0,,,,-100.0,1,Mixed Team
+3,DigitalPaani,52,478,Green/CleanTech,2,1.0,1.0,0,Middle,Jaipur,Rajasthan,220.0,,30.0,,,70.0,1.0,7000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,70.0,0,Mixed Team
+4,FAEBeauty,1,479,Beauty/Fashion,1,0.0,1.0,0,Middle,Mumbai,Maharashtra,1000.0,,,,50.0,100.0,1.0,10000.0,1,1.0,100.0,1.5,,,6666.666667,2.0,50.0,0.75,,,,,,,,50.0,0.75,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Female Only
+4,CONFECT,1,480,Food and Beverage,1,0.0,1.0,0,Middle,Delhi,Delhi,,125.0,,,800.0,100.0,1.0,10000.0,1,1.0,100.0,2.0,,,5000.0,1.0,100.0,2.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Female Only
+4,Indulge,1,481,Technology/Software,2,1.0,1.0,0,Middle,Goa,Goa,,30.0,,,,50.0,1.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,0,Mixed Team
+4,BLFabric,2,482,Beauty/Fashion,1,1.0,0.0,0,Middle,Surat,Gujarat,525.0,240.0,,10.0,250.0,100.0,2.0,5000.0,1,1.0,100.0,5.0,,,2000.0,2.0,,,,,,,,,,,,,,,,50.0,2.5,,,,,50.0,2.5,,1.0,1.0,,1.0,,1.0,,0.0,1,Male Only
+4,CultureCircle,2,483,Beauty/Fashion,2,2.0,0.0,0,Young,Gurugram,Haryana,,44.0,,,,120.0,0.5,24000.0,1,1.0,300.0,3.0,,,10000.0,2.0,,,,,,,,,,,,,,,,150.0,1.5,,,,,150.0,1.5,,1.0,1.0,,1.0,,1.0,,-180.0,1,Male Only
+4,NexeraHealth,2,484,Medical/Health,1,1.0,0.0,0,Young,Jaipur,Rajasthan,,,,,,75.0,1.0,7500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,,1.0,,75.0,0,Male Only
+4,NOOE,3,485,Technology/Software,2,1.0,1.0,0,Middle,"Delhi,Pune","Delhi,Maharashtra",,50.0,,40.0,,50.0,1.0,5000.0,1,1.0,500.0,51.0,,,980.3921569,1.0,,,,,,,,,,,,,500.0,51.0,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,-450.0,1,Mixed Team
+4,GoZero,3,486,Food and Beverage,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,,330.0,70.0,,,100.0,1.0,10000.0,1,1.0,100.0,1.5,,,6666.666667,1.0,,,,,,,,,,100.0,1.5,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+4,CurveElectric,3,487,Technology/Software,2,2.0,0.0,0,Middle,Srinagar,Jammu & Kashmir,,,,,150.0,500.0,5.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,500.0,0,Male Only
+4,Gudworld,4,488,Food and Beverage,2,0.0,2.0,0,Young,Aurangabad,Maharashtra,600.0,69.0,,,,50.0,2.0,2500.0,1,1.0,50.0,5.0,,,1000.0,1.0,,,,,,,,,,50.0,5.0,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,0.0,1,Female Only
+4,airth,4,489,Lifestyle/Home,2,2.0,0.0,0,Middle,Delhi,Delhi,600.0,40.0,,,,60.0,1.0,6000.0,1,1.0,100.0,3.7,,,2702.702703,2.0,,,,50.0,1.85,,,,,50.0,1.85,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,-40.0,1,Male Only
+4,OneDios,4,490,Lifestyle/Home,1,1.0,0.0,0,Middle,Noida,Uttar Pradesh,357.0,,,,,75.0,1.5,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,75.0,0,Male Only
+4,InnerGize,5,491,Medical/Health,3,2.0,1.0,0,Middle,Delhi,Delhi,,,,,,54.0,1.5,3600.0,1,1.0,100.0,4.2,,,2380.952381,3.0,,,,,,,,,,33.333,1.4,,,,,33.333,1.4,,,,,33.333,1.4,,,1.0,,1.0,,1.0,,-46.0,1,Mixed Team
+4,PersonalTouchSkincare,5,492,Beauty/Fashion,2,1.0,1.0,0,Middle,Panipat,Haryana,1200.0,,,,38.0,120.0,1.0,12000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,120.0,0,Mixed Team
+4,KIWIKisanWindow,5,493,Lifestyle/Home,2,1.0,1.0,1,Middle,Dehradun,Uttarakhand,506.0,,,,250.0,50.0,1.0,5000.0,1,1.0,250.0,10.0,,,2500.0,1.0,,,,,,,,,,,,,,,,,,,,,,250.0,10.0,,,1.0,,1.0,,1.0,,-200.0,1,Mixed Team
+4,TripoleGear,6,494,Fitness/Sports/Outdoors,1,1.0,0.0,0,Middle,Delhi,Delhi,1420.0,160.0,47.0,,250.0,100.0,1.0,10000.0,1,1.0,75.0,1.15,25.0,9.0,6521.73913,1.0,,,,,,,,,,,,,,,,75.0,1.15,25.0,,,,,,,1.0,,1.0,1.0,,1.0,,25.0,1,Male Only
+4,Neosapien,6,495,Technology/Software,2,2.0,0.0,0,Young,"Gwalior,Indore",Madhya Pradesh,,,,,,80.0,2.5,3200.0,1,1.0,80.0,4.0,,,2000.0,1.0,80.0,4.0,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,0.0,1,Male Only
+4,MissCheesecake,6,496,Food and Beverage,2,1.0,1.0,0,Young,Jodhpur,Rajasthan,,850.0,50.0,35.0,6.0,30.0,5.0,600.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,30.0,1,Mixed Team
+4,SpeedKitchen,7,497,Food and Beverage,2,2.0,0.0,0,Middle,Delhi,Delhi,550.0,,,2.0,,200.0,3.0,6666.666667,1,1.0,200.0,6.0,,,3333.333333,3.0,,,,,,,,,,,,,,,,66.66,2.0,,,,,133.33,4.0,,,1.0,,1.0,,1.0,,0.0,1,Male Only
+4,MudgarClub,7,498,Fitness/Sports/Outdoors,2,2.0,0.0,0,Middle,Unknown,Haryana,,10.0,,,,50.0,10.0,500.0,1,1.0,50.0,12.5,,,400.0,1.0,,,,,,,,,,,,,,,,50.0,12.5,,,,,,,,,1.0,,1.0,,1.0,,0.0,1,Male Only
+4,ImagiMake,7,499,Children/Education,2,1.0,1.0,1,Middle,Mumbai,Maharashtra,5600.0,,,,,150.0,0.5,30000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,150.0,1,Mixed Team
+4,BeastLife,8,500,Medical/Health,2,2.0,0.0,0,Middle,"Kanpur,Lucknow",Uttar Pradesh,,23.0,,,,100.0,1.0,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,100.0,0,Male Only
+4,GoDevil,8,501,Beauty/Fashion,2,1.0,1.0,0,Young,Gurugram,Haryana,275.0,51.0,60.0,,,80.0,2.0,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,80.0,0,Mixed Team
+4,Havintha,8,502,Beauty/Fashion,1,1.0,0.0,0,Middle,Indore,Madhya Pradesh,500.0,62.0,,,,50.0,2.0,2500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,50.0,1,Male Only
+4,NurturingGreen,9,503,Lifestyle/Home,1,1.0,0.0,0,Middle,Lucknow,Uttar Pradesh,2800.0,400.0,,,,100.0,1.0,10000.0,1,1.0,50.0,1.25,50.0,10.0,4000.0,1.0,,,,50.0,1.25,50.0,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,50.0,1,Male Only
+4,kyari,9,504,Lifestyle/Home,2,2.0,0.0,0,Middle,Indore,Madhya Pradesh,1048.0,263.0,70.0,,,80.0,0.8,10000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,80.0,1,Male Only
+4,ProjectClay,10,505,Children/Education,2,1.0,1.0,0,Young,Goa,Goa,,,,,,15.0,10.0,150.0,1,1.0,15.0,10.0,,,150.0,1.0,15.0,10.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+4,DeniBikes,10,506,Vehicles/Electrical Vehicles,1,1.0,0.0,0,Young,Pune,Maharashtra,,,,,,30.0,10.0,300.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,30.0,0,Male Only
+4,PrettyLittleShop,10,507,Lifestyle/Home,1,0.0,1.0,0,Young,Mumbai,Maharashtra,,86.0,77.0,62.0,,30.0,10.0,300.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,30.0,0,Female Only
+4,Aquapeya,11,508,Lifestyle/Home,2,2.0,0.0,0,Middle,Sangli,Maharashtra,1200.0,,,,,70.0,2.0,3500.0,1,1.0,70.0,3.0,,,2333.333333,2.0,35.0,1.5,,,,,,,,,,,,,,35.0,1.5,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,0.0,1,Male Only
+4,Jarsh,11,509,Manufacturing,3,3.0,0.0,0,Middle,Hyderabad,Telangana,,50.0,,,,50.0,1.0,5000.0,1,1.0,50.0,1.5,,,3333.333333,1.0,,,,,,,,,,50.0,1.5,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,0.0,1,Male Only
+4,DACBY,11,510,Beauty/Fashion,1,1.0,0.0,0,Middle,Kanpur,Uttar Pradesh,,30.0,24.0,,,75.0,2.2,3409.090909,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,75.0,0,Male Only
+4,Shyle,12,511,Beauty/Fashion,2,1.0,1.0,1,Middle,Jaipur,Rajasthan,1500.0,120.0,,,,70.0,1.0,7000.0,1,1.0,70.0,1.5,,,4666.666667,2.0,35.0,0.75,,,,,,,,,,,,,,35.0,0.75,,,,,,,,1.0,1.0,1.0,,,1.0,,0.0,1,Mixed Team
+4,SavaniHeritage,12,512,Business Services,3,3.0,0.0,0,Middle,Mumbai,Maharashtra,12400.0,,,9.0,,300.0,1.0,30000.0,1,1.0,100.0,0.8,200.0,10.0,12500.0,1.0,,,,,,,,,,,,,,,,100.0,0.8,200.0,,,,,,,1.0,1.0,1.0,,,1.0,,200.0,1,Male Only
+4,SNEAKINN,12,513,Beauty/Fashion,2,1.0,1.0,1,Middle,Gurugram,Haryana,590.0,,43.0,,,90.0,3.0,3000.0,1,1.0,90.0,6.5,,,1384.615385,1.0,,,,,,,90.0,6.5,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,1.0,,0.0,1,Mixed Team
+4,fupro,13,514,Medical/Health,2,2.0,0.0,0,Young,Chandigarh,"Punjab,Kerala",250.0,,45.0,,20.0,60.0,1.0,6000.0,1,1.0,60.0,4.0,,,1500.0,3.0,20.0,1.333,,,,,,,,20.0,1.333,,,,,20.0,1.333,,,,,,,,1.0,,1.0,1.0,,1.0,,0.0,1,Male Only
+4,Kanvas,13,515,Beauty/Fashion,1,0.0,1.0,0,Young,Mumbai,Maharashtra,77.0,,,15.0,,60.0,6.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,60.0,0,Female Only
+4,ezo,13,516,Manufacturing,3,3.0,0.0,0,Middle,Akola,Maharashtra,1200.0,,,,,50.0,0.33,15151.51515,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,50.0,0,Male Only
+4,Seven,14,517,Technology/Software,3,3.0,0.0,0,Middle,Mumbai,Maharashtra,61.0,,,,,75.0,1.0,7500.0,1,1.0,75.0,1.5,,,5000.0,3.0,,,,25.0,0.5,,,,,,,,25.0,0.5,,,,,,,,25.0,0.5,,,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+4,TheFutureAnimations,14,518,Technology/Software,2,2.0,0.0,0,Young,Delhi,Delhi,160.0,8.0,,40.0,,50.0,2.5,2000.0,1,1.0,50.0,10.0,,,500.0,1.0,,,,,,,,,,,,,50.0,10.0,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+4,Aignosis,14,519,Technology/Software,2,2.0,0.0,0,Young,Jaipur,Rajasthan,,,,,,50.0,4.0,1250.0,1,1.0,100.0,8.0,,,1250.0,3.0,,,,,,,,,,33.333,2.666,,33.333,2.666,,,,,,,,33.333,2.666,,,1.0,1.0,1.0,1.0,,,-50.0,1,Male Only
+4,Rosha,15,520,Manufacturing,3,3.0,0.0,0,Middle,Delhi,Delhi,800.0,,,15.0,,60.0,1.0,6000.0,1,1.0,60.0,4.0,,,1500.0,2.0,,,,,,,,,,30.0,2.0,,,,,30.0,2.0,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,0.0,1,Male Only
+4,MakeMyPayment,15,521,Technology/Software,4,3.0,1.0,1,Middle,Ujjain,Madhya Pradesh,,,,,,30.0,3.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,30.0,0,Mixed Team
+4,PatchUp,15,522,Medical/Health,1,0.0,1.0,0,Middle,Delhi,Delhi,,,90.0,,,50.0,1.75,2857.142857,1,1.0,50.0,2.27,,,2202.643172,1.0,,,,,,,50.0,2.27,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,0.0,1,Female Only
+4,tikitoro,16,523,Beauty/Fashion,1,0.0,1.0,0,Middle,Chennai,Tamil Nadu,850.0,,68.0,,,25.0,0.5,5000.0,1,1.0,25.0,1.0,,,2500.0,1.0,25.0,1.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,0.0,1,Female Only
+4,Ashva,16,524,Medical/Health,1,0.0,1.0,0,Young,Ghaziabad,Uttar Pradesh,70.0,,49.0,,,50.0,1.25,4000.0,1,1.0,50.0,4.0,,,1250.0,1.0,,,,50.0,4.0,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,0.0,1,Female Only
+4,AseemShakti,16,525,Beauty/Fashion,1,0.0,1.0,0,Middle,Mumbai,Maharashtra,130.0,,,20.0,,50.0,2.5,2000.0,1,1.0,50.0,10.0,,,500.0,1.0,,,,,,,50.0,10.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,0.0,1,Female Only
+4,RBDMachineTools,17,526,Agriculture,2,2.0,0.0,0,Middle,Jaipur,Rajasthan,1437.0,267.0,,8.0,,100.0,1.0,10000.0,1,1.0,50.0,1.0,50.0,9.0,5000.0,2.0,25.0,0.5,25.0,,,,,,,,,,,,,25.0,0.5,25.0,,,,,,,1.0,,1.0,1.0,,1.0,,50.0,1,Male Only
+4,MidasPaint,17,527,Green/CleanTech,4,4.0,0.0,0,Middle,Pune,Maharashtra,,,,,,300.0,5.0,6000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,300.0,0,Male Only
+4,GoodlandPickleball,17,528,Fitness/Sports/Outdoors,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,270.0,,,,,80.0,4.0,2000.0,1,1.0,80.0,6.0,,,1333.333333,1.0,,,,,,,,,,80.0,6.0,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,0.0,1,Male Only
+4,TheNaturikCo,18,529,Food and Beverage,2,1.0,1.0,0,Middle,Panchkula,Haryana,582.0,,69.0,,,50.0,2.0,2500.0,1,1.0,400.0,22.22,,,1800.180018,5.0,,,,80.0,4.444,,80.0,4.444,,80.0,4.444,,80.0,4.444,,,,,,,,80.0,4.444,,,1.0,1.0,1.0,1.0,,,-350.0,1,Mixed Team
+4,Metashot,18,530,Fitness/Sports/Outdoors,3,3.0,0.0,0,Middle,Bangalore,Karnataka,819.0,,,,,80.0,1.5,5333.333333,1,1.0,160.0,5.0,,,3200.0,2.0,,,,80.0,2.5,,80.0,2.5,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,-80.0,1,Male Only
+4,GabruDiChaap,18,531,Food and Beverage,2,2.0,0.0,0,Middle,Hyderabad,Telangana,738.0,94.0,,,,70.0,1.0,7000.0,1,1.0,140.0,6.0,,,2333.333333,3.0,,,,46.666,2.0,,46.666,2.0,,,,,46.666,2.0,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,-70.0,1,Male Only
+4,YaanMan,19,532,Beauty/Fashion,1,1.0,0.0,0,Young,Ahmedabad,Gujarat,35.0,,,,,50.0,6.0,833.3333333,1,1.0,100.0,20.0,,,500.0,2.0,,,,,,,50.0,10.0,,50.0,10.0,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-50.0,1,Male Only
+4,SonicLamb,19,533,Lifestyle/Home,2,2.0,0.0,0,Middle,Mangalore,Karnataka,100.0,28.0,,,,50.0,1.0,5000.0,1,1.0,50.0,1.0,,,5000.0,1.0,,,,,,,,,,,,,50.0,1.0,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+4,Woolah,19,534,Food and Beverage,1,1.0,0.0,0,Middle,Sivasagar,Assam,200.0,19.0,,,,50.0,1.66,3012.048193,1,1.0,50.0,2.5,,,2000.0,1.0,,,,,,,,,,50.0,2.5,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+4,EM5,20,535,Beauty/Fashion,1,1.0,0.0,0,Middle,Indore,Madhya Pradesh,835.0,170.0,70.0,,,70.0,2.0,3500.0,1,1.0,100.0,10.0,,,1000.0,1.0,,,,,,,,,,100.0,10.0,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,-30.0,1,Male Only
+4,WomanLikeU,20,536,Beauty/Fashion,2,1.0,1.0,0,Middle,Bangalore,Karnataka,470.0,72.0,,,,100.0,2.0,5000.0,1,1.0,100.0,3.0,,,3333.333333,1.0,,,,,,,,,,100.0,3.0,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+4,BookLeafPublishing,20,537,Others,2,1.0,1.0,0,Young,"Delhi,Srinagar","Delhi,Jammu & Kashmir",320.0,,,,,90.0,5.0,1800.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,90.0,0,Mixed Team
+4,Str8bat,21,538,Fitness/Sports/Outdoors,3,3.0,0.0,0,Old,Bangalore,Karnataka,120.0,18.0,,,,150.0,1.0,15000.0,1,1.0,150.0,3.5,,,4285.714286,2.0,75.0,1.75,,,,,,,,75.0,1.75,,,,,,,,,,,,,,1.0,1.0,,1.0,,1.0,,0.0,1,Male Only
+4,Ruby'sOrganics,21,539,Beauty/Fashion,1,0.0,1.0,0,Middle,Mumbai,Maharashtra,450.0,,,,100.0,100.0,2.5,4000.0,1,1.0,100.0,8.0,,,1250.0,1.0,,,,,,,,,,,,,,,,,,,,,,100.0,8.0,,1.0,1.0,,1.0,,1.0,,0.0,1,Female Only
+4,TheGoodDoll,21,540,Children/Education,2,1.0,1.0,1,Middle,Ooty,Tamil Nadu,70.0,,,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,,1.0,,50.0,0,Mixed Team
+4,Schickwheel,22,541,Manufacturing,2,2.0,0.0,0,Middle,Delhi,Delhi,,,,,,70.0,1.0,7000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,70.0,1,Male Only
+4,ClapStoreToys,22,542,Children/Education,2,2.0,0.0,0,Young,Pune,Maharashtra,254.0,62.0,,,,80.0,4.0,2000.0,1,1.0,100.0,10.0,,,1000.0,5.0,,,,20.0,2.0,,20.0,2.0,,20.0,2.0,,20.0,2.0,,,,,,,,20.0,2.0,,,1.0,1.0,1.0,1.0,,,-20.0,1,Male Only
+4,RahejaSolarFoodProcessing,22,543,Manufacturing,2,1.0,1.0,0,Middle,Indore,Madhya Pradesh,700.0,,15.0,,,50.0,1.0,5000.0,1,1.0,175.0,4.38,,,3995.43379,3.0,,,,25.0,0.625,,,,,,,,25.0,0.625,,,,,,,,125.0,3.13,,,1.0,1.0,1.0,1.0,,,-125.0,1,Mixed Team
+4,Wanderlooms,23,544,Fitness/Sports/Outdoors,2,2.0,0.0,0,Middle,Bhopal,Madhya Pradesh,261.0,32.0,,,,50.0,2.5,2000.0,1,1.0,50.0,4.0,,,1250.0,2.0,25.0,2.0,,,,,,,,,,,,,,25.0,2.0,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,0.0,1,Male Only
+4,Ugees,23,545,Lifestyle/Home,2,1.0,1.0,1,Middle,Noida,Uttar Pradesh,175.0,29.0,,,,50.0,2.5,2000.0,1,1.0,50.0,4.0,,,1250.0,1.0,,,,,,,50.0,4.0,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,0.0,1,Mixed Team
+4,Alt.fCoworking,23,546,Business Services,2,2.0,0.0,0,Middle,Gurugram,Haryana,3000.0,,,,,100.0,0.75,13333.33333,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,100.0,1,Male Only
+4,BurgerBae,24,547,Beauty/Fashion,3,1.0,2.0,0,Young,"Ludhiana,Kolkata","Punjab,West Bengal",1180.0,92.0,,5.0,,100.0,2.5,4000.0,1,1.0,200.0,20.0,,,1000.0,3.0,,,,,,,66.666,6.666,,66.666,6.666,,,,,,,,,,,66.666,6.666,,1.0,,1.0,1.0,,,,-100.0,1,Mixed Team
+4,BobaBhai,24,548,Food and Beverage,1,1.0,0.0,0,Middle,Bangalore,Karnataka,,170.0,,,42.0,50.0,0.3,16666.66667,1,1.0,90.0,1.0,,,9000.0,2.0,45.0,0.5,,,,,,,,,,,,,,,,,,,,45.0,0.5,,1.0,,1.0,1.0,,,,-40.0,1,Male Only
+4,Hexafun,24,549,Beauty/Fashion,2,1.0,1.0,0,Middle,"Mumbai,Delhi","Maharashtra,Delhi",320.0,57.0,,,,100.0,4.0,2500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,100.0,0,Mixed Team
+4,RepeatGud,25,550,Food and Beverage,1,0.0,1.0,0,Young,Raipur,Chhattisgarh,,1.0,,,,50.0,5.0,1000.0,1,1.0,50.0,10.0,,,500.0,1.0,,,,,,,50.0,10.0,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,0.0,1,Female Only
+4,SkateSupplyIndia,25,551,Fitness/Sports/Outdoors,2,1.0,1.0,1,Middle,Chandigarh,Punjab,85.0,,,9.0,,50.0,2.0,2500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,50.0,1,Mixed Team
+4,UtopianDrinks,25,552,Food and Beverage,2,1.0,1.0,1,Middle,Thane,Maharashtra,2915.0,7.0,,,,40.0,1.8,2222.222222,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,40.0,0,Mixed Team
+4,GOFIG,26,553,Green/CleanTech,2,1.0,1.0,1,Middle,Pune,Maharashtra,,2.27,35.0,,,50.0,2.0,2500.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,50.0,1,Mixed Team
+4,Joyspoon,26,554,Food and Beverage,2,1.0,1.0,1,Young,Ahmedabad,Gujarat,,13.0,,,,40.0,1.5,2666.666667,1,1.0,40.0,2.0,,,2000.0,1.0,,,,,,,,,,,,,,,,40.0,2.0,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,0.0,1,Mixed Team
+4,bambinos,26,555,Children/Education,2,2.0,0.0,0,Middle,Bangalore,Karnataka,110.0,,,,,100.0,1.0,10000.0,1,1.0,100.0,1.5,,,6666.666667,3.0,33.333,0.5,,,,,33.333,0.5,,,,,,,,33.333,0.5,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,0.0,1,Male Only
+4,FundooLabs,27,556,Children/Education,1,1.0,0.0,0,Middle,Vadodara,Gujarat,150.0,32.0,,,,60.0,4.0,1500.0,1,1.0,66.0,7.0,,,942.8571429,2.0,,,,,,,33.0,3.5,,33.0,3.5,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-6.0,1,Male Only
+4,Gaon,27,557,Food and Beverage,1,1.0,0.0,0,Middle,Champaran,Bihar,550.0,49.0,,7.0,,80.0,4.0,2000.0,1,1.0,80.0,8.0,,,1000.0,2.0,,,,40.0,4.0,,40.0,4.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+4,EriWeave,27,558,Beauty/Fashion,2,0.0,2.0,0,Middle,Kdonghulu,Meghalaya,18.0,2.2,,,,20.0,12.0,166.6666667,1,1.0,20.0,12.0,,,166.6666667,2.0,10.0,6.0,,,,,10.0,6.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Female Only
+4,PaleooBakes,28,559,Food and Beverage,2,0.0,2.0,0,Middle,Mumbai,Maharashtra,150.0,,,39.0,,100.0,6.5,1538.461538,1,1.0,100.0,9.0,,,1111.111111,2.0,,,,50.0,4.5,,50.0,4.5,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Female Only
+4,NeuraSim,28,560,Medical/Health,3,3.0,0.0,0,Middle,Bangalore,Karnataka,0.0,,,,,100.0,8.0,1250.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,0,Male Only
+4,Offmint,28,561,Beauty/Fashion,1,1.0,0.0,0,Middle,Samastipur,Bihar,,40.0,,,,0.0001,1.0,0.01,1,1.0,10.0,4.0,,,250.0,5.0,2.0,0.8,,2.0,0.8,,2.0,0.8,,2.0,0.8,,2.0,0.8,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-9.9999,1,Male Only
+4,Chokhat,29,562,Lifestyle/Home,1,0.0,1.0,0,Middle,Delhi,Delhi,55.0,,,8.0,75.0,50.0,7.0,714.2857143,1,1.0,30.0,10.0,20.0,10.0,300.0,2.0,,,,,,,15.0,5.0,10.0,,,,15.0,5.0,10.0,,,,,,,,,,,1.0,1.0,1.0,1.0,,,20.0,1,Female Only
+4,ZenmaCoffee,29,563,Food and Beverage,2,1.0,1.0,0,Young,Gurugram,Haryana,,8.0,,,,60.0,3.5,1714.285714,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,60.0,0,Mixed Team
+4,TheEleFant,29,564,Children/Education,2,1.0,1.0,1,Middle,Mumbai,Maharashtra,,,58.0,,,60.0,1.0,6000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,60.0,0,Mixed Team
+4,BetterNutrition,30,565,Food and Beverage,2,1.0,1.0,1,Middle,Lucknow,Uttar Pradesh,1000.0,,40.0,20.0,,60.0,1.0,6000.0,1,1.0,60.0,1.0,,,6000.0,1.0,60.0,1.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,0.0,1,Mixed Team
+4,PinqPolka,30,566,Beauty/Fashion,3,1.0,2.0,0,Middle,Faridabad,Haryana,363.0,,74.0,,,100.0,2.5,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,100.0,0,Mixed Team
+4,Vibrasense,30,567,Medical/Health,1,1.0,0.0,0,Middle,Sonipat,Haryana,,,,,,100.0,2.0,5000.0,1,1.0,100.0,4.76,,,2100.840336,2.0,50.0,2.38,,,,,,,,,,,50.0,2.38,,,,,,,,,,,1.0,1.0,1.0,,1.0,,,0.0,1,Male Only
+4,NearBook,31,568,Children/Education,1,1.0,0.0,0,Young,Sanchore,Rajasthan,,,,,,40.0,20.0,200.0,1,1.0,40.0,20.0,,,200.0,1.0,,,,,,,40.0,20.0,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,1.0,,0.0,1,Male Only
+4,Memotag,31,569,Medical/Health,1,1.0,0.0,0,Young,Delhi,Delhi,,,,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,1.0,,50.0,0,Male Only
+4,Klimate,31,570,Beauty/Fashion,3,3.0,0.0,0,Young,"Bangalore,Gular","Karnataka,Assam,Jharkhand",,,,,,54.0,3.0,1800.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,1.0,,54.0,0,Male Only
+4,HealthFab,32,571,Medical/Health,3,3.0,0.0,0,Middle,Unknown,Assam,834.0,,,,,100.0,3.0,3333.333333,1,1.0,200.0,7.0,,,2857.142857,4.0,,,,50.0,1.75,,50.0,1.75,,50.0,1.75,,50.0,1.75,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,-100.0,1,Male Only
+4,PieMatrix,32,572,Others,2,2.0,0.0,0,Young,Delhi,Delhi,165.0,,,,,100.0,3.0,3333.333333,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,100.0,1,Male Only
+4,Sudathi,32,573,Beauty/Fashion,3,3.0,0.0,0,Middle,Surat,Gujarat,,2.66,,,,100.0,1.0,10000.0,1,1.0,100.0,4.0,,,2500.0,3.0,,,,,,,33.333,1.333,,33.333,1.333,,33.333,1.333,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+4,Moderate,33,574,Medical/Health,3,2.0,1.0,0,Middle,Hyderabad,Telangana,,,,,,50.0,1.25,4000.0,1,1.0,100.0,5.0,,,2000.0,2.0,,,,,,,,,,50.0,2.5,,,,,,,,,,,50.0,2.5,,,1.0,1.0,1.0,1.0,,,-50.0,1,Mixed Team
+4,HireForCare,33,575,Medical/Health,2,2.0,0.0,0,Middle,"Ghaziabad,Jaipur","Uttar Pradesh,Rajasthan",,,,,,36.0,3.0,1200.0,1,1.0,36.0,5.0,,,720.0,5.0,,,,7.2,1.0,,7.2,1.0,,7.2,1.0,,7.2,1.0,,,,,,,,7.2,1.0,,,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+4,DreamSmile,33,576,Medical/Health,2,2.0,0.0,0,Middle,Mumbai,Maharashtra,,,67.0,,,80.0,6.0,1333.333333,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,80.0,0,Male Only
+4,Madmix,34,577,Food and Beverage,1,1.0,0.0,0,Middle,Mumbai,Maharashtra,,,,,20.0,50.0,1.0,5000.0,1,1.0,50.0,5.0,,,1000.0,1.0,,,,,,,,,,,,,,,,50.0,5.0,,,,,,,,1.0,1.0,,1.0,,1.0,,0.0,1,Male Only
+4,Palmonas,34,578,Beauty/Fashion,2,1.0,1.0,1,Middle,Pune,Maharashtra,1350.0,,76.0,,,126.0,1.0,12600.0,1,1.0,126.0,1.0,,,12600.0,2.0,63.0,0.5,,,,,,,,,,,,,,63.0,0.5,,,,,,,,1.0,1.0,,1.0,,1.0,,0.0,1,Mixed Team
+4,MKPowerAndMobility,34,579,Vehicles/Electrical Vehicles,2,2.0,0.0,0,Old,Pune,Maharashtra,,,,,,350.0,5.0,7000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,,1.0,,350.0,0,Male Only
+4,Nidhi'sGrandmaaSecret,35,580,Beauty/Fashion,3,1.0,2.0,1,Middle,Gurugram,Haryana,400.0,,,,,70.0,2.0,3500.0,1,1.0,70.0,5.0,,,1400.0,1.0,,,,,,,70.0,5.0,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+4,Solnce,35,581,Manufacturing,2,2.0,0.0,0,Middle,Surat,Gujarat,2193.0,,13.0,,,100.0,1.5,6666.666667,1,1.0,100.0,2.5,,,4000.0,1.0,,,,,,,,,,100.0,2.5,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,0.0,1,Male Only
+4,BornGood,35,582,Lifestyle/Home,1,1.0,0.0,0,Middle,Bangalore,Karnataka,526.0,70.0,,,,70.0,1.0,7000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,70.0,0,Male Only
+4,DorabiAndAmili,36,583,Beauty/Fashion,3,1.0,2.0,1,Middle,Gurugram,Haryana,345.0,,,,,75.0,3.0,2500.0,1,1.0,100.0,4.0,,,2500.0,2.0,,,,,,,50.0,2.0,,50.0,2.0,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,-25.0,1,Mixed Team
+4,ZebraLearn,36,584,Children/Education,2,1.0,1.0,0,Middle,Surat,Gujarat,1070.0,164.0,,,,100.0,0.8,12500.0,1,1.0,100.0,1.6,,,6250.0,1.0,,,,,,,,,,,,,,,,100.0,1.6,,,,,,,,1.0,,1.0,1.0,,1.0,,0.0,1,Mixed Team
+4,ExclusiveLane,36,585,Lifestyle/Home,2,2.0,0.0,0,Middle,Gurugram,Haryana,1400.0,,,,,50.0,1.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,50.0,0,Male Only
+4,Medial,37,586,Technology/Software,4,4.0,0.0,0,Young,Bangalore,Karnataka,,,,,,50.0,1.0,5000.0,1,1.0,50.0,2.5,,,2000.0,1.0,,,,,,,,,,,,,,,,50.0,2.5,,,,,,,,1.0,,1.0,1.0,,1.0,,0.0,1,Male Only
+4,PanchalDairy,37,587,Food and Beverage,2,2.0,0.0,0,Middle,Surendranagar,Gujarat,178.0,,,,,20.0,10.0,200.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,20.0,0,Male Only
+4,MusicPandit,37,588,Children/Education,1,0.0,1.0,0,Middle,Kochi,Kerala,,19.0,,,,50.0,1.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,50.0,0,Female Only
+4,Cograd,38,589,Children/Education,2,2.0,0.0,0,Middle,Etawah,Uttar Pradesh,192.0,,,,,100.0,2.0,5000.0,1,1.0,50.0,6.0,50.0,9.0,833.3333333,3.0,16.666,2.0,16.666,16.666,2.0,16.666,,,,,,,,,,16.666,2.0,16.666,,,,,,,1.0,1.0,,1.0,,1.0,,50.0,1,Male Only
+4,EatBetterCo,38,590,Food and Beverage,3,1.0,2.0,1,Middle,Jaipur,Rajasthan,1447.0,,,,,50.0,0.5,10000.0,1,1.0,50.0,0.5,,,10000.0,1.0,50.0,0.5,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,,1.0,,0.0,1,Mixed Team
+4,Earthful,38,591,Medical/Health,2,0.0,2.0,0,Middle,Hyderabad,Telangana,705.0,,,,24.0,75.0,1.0,7500.0,1,1.0,75.0,2.5,,,3000.0,1.0,,,,,,,,,,,,,,,,75.0,2.5,,,,,,,,1.0,1.0,,1.0,,1.0,,0.0,1,Female Only
+4,Trajectory,39,592,Vehicles/Electrical Vehicles,2,2.0,0.0,0,Middle,Delhi,Delhi,620.0,100.0,,,,100.0,2.0,5000.0,1,1.0,50.0,3.0,50.0,8.0,1666.666667,1.0,,,,,,,,,,,,,,,,50.0,3.0,50.0,,,,,,,1.0,,1.0,1.0,1.0,1.0,,50.0,1,Male Only
+4,KaviThePoetry-ArtProject,39,593,Green/CleanTech,2,1.0,1.0,0,Middle,Unknown,Unknown,356.0,36.0,,20.0,,60.0,1.5,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,60.0,0,Mixed Team
+4,F2DF,39,594,Agriculture,4,3.0,1.0,0,Middle,Jind,Haryana,924.0,,,,,50.0,1.0,5000.0,1,1.0,5.0,2.0,45.0,10.0,250.0,1.0,,,,,,,,,,5.0,2.0,45.0,,,,,,,,,,,,,1.0,,1.0,1.0,1.0,1.0,,45.0,1,Mixed Team
+4,SugarStrings.ai,40,595,Medical/Health,3,3.0,0.0,0,Middle,"Kalady, Vuyyuru","Kerala,Andhra Pradesh",,,,,,100.0,2.5,4000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,100.0,0,Male Only
+4,MomsHome,40,596,Children/Education,2,2.0,0.0,0,Middle,Jaipur,Rajasthan,1250.0,180.0,,,,75.0,1.0,7500.0,1,1.0,75.0,2.0,,,3750.0,1.0,,,,75.0,2.0,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,0.0,1,Male Only
+4,Catwalk,40,597,Food and Beverage,2,2.0,0.0,0,Middle,Delhi,Delhi,,6.0,65.0,,,100.0,4.16,2403.846154,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,100.0,0,Male Only
+4,Beautywise,41,598,Beauty/Fashion,2,1.0,1.0,0,Middle,Delhi,Delhi,670.0,,,,,100.0,1.5,6666.666667,1,1.0,300.0,6.0,,,5000.0,1.0,,,,,,,,,,300.0,6.0,,,,,,,,,,,,,,1.0,1.0,,1.0,,1.0,,-200.0,1,Mixed Team
+4,Ivory,41,599,Medical/Health,2,2.0,0.0,0,Middle,Bangalore,Karnataka,,,,,,50.0,1.25,4000.0,1,1.0,50.0,5.0,,,1000.0,1.0,50.0,5.0,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,,1.0,,0.0,1,Male Only
+4,TheHousePartyBySavar,41,600,Business Services,2,1.0,1.0,1,Middle,Gurugram,Haryana,368.0,,,,,100.0,5.0,2000.0,1,1.0,50.0,5.0,50.0,8.0,1000.0,1.0,,,,,,,,,,,,,,,,50.0,5.0,50.0,,,,,,,1.0,1.0,,1.0,,1.0,,50.0,1,Mixed Team
+4,GlowGlossary,42,601,Food and Beverage,2,0.0,2.0,0,Middle,"Bangalore,Ghaziabad","Karnataka,Uttar Pradesh",,,58.0,31.0,,60.0,4.0,1500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,1.0,,60.0,0,Female Only
+4,SinghDentalCare,42,602,Medical/Health,1,1.0,0.0,0,Middle,Amritsar,Punjab,90.0,,,,,100.0,5.0,2000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,1.0,,100.0,0,Male Only
+4,TribalVeda,42,603,Food and Beverage,2,1.0,1.0,1,Middle,Udaipur,Rajasthan,174.0,,47.0,,,50.0,2.0,2500.0,1,1.0,50.0,2.8,,,1785.714286,1.0,,,,,,,,,,,,,,,,50.0,2.8,,,,,,,,1.0,1.0,1.0,,,1.0,,0.0,1,Mixed Team
+4,Anuvad,43,604,Beauty/Fashion,1,0.0,1.0,0,Middle,Ahmedabad,Gujarat,22.0,,,,,50.0,5.0,1000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,1.0,,50.0,0,Female Only
+4,Fitelo,43,605,Fitness/Sports/Outdoors,2,2.0,0.0,0,Middle,Mohali,Punjab,9100.0,750.0,70.0,,,150.0,0.5,30000.0,1,1.0,150.0,1.0,,,15000.0,2.0,75.0,0.5,,75.0,0.5,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,1.0,,0.0,1,Male Only
+4,Nanighar,43,606,Food and Beverage,2,1.0,1.0,1,Middle,Kolkata,West Bengal,,64.0,,,,100.0,5.0,2000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,,,1.0,,100.0,0,Mixed Team
+4,GoodMonk,44,607,Fitness/Sports/Outdoors,2,1.0,1.0,1,Middle,Bangalore,Karnataka,200.0,35.0,75.0,,,100.0,1.67,5988.023952,1,1.0,50.0,1.0,50.0,10.0,5000.0,1.0,,,,50.0,1.0,50.0,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,50.0,1,Mixed Team
+4,Artbuzz,44,608,Business Services,2,1.0,1.0,0,Middle,Delhi,Delhi,378.0,,,,,100.0,3.0,3333.333333,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,100.0,0,Mixed Team
+4,Tulua,44,609,Food and Beverage,2,1.0,1.0,0,Middle,Mumbai,Maharashtra,290.0,45.0,,,,50.0,2.0,2500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,50.0,0,Mixed Team
+4,Taffykids,45,610,Children/Education,3,1.0,2.0,1,Middle,Mumbai,Maharashtra,1200.0,150.0,75.0,,,75.0,1.0,7500.0,1,1.0,75.0,1.5,,,5000.0,2.0,,,,37.5,0.75,,,,,,,,,,,37.5,0.75,,,,,,,,1.0,1.0,,1.0,,1.0,,0.0,1,Mixed Team
+4,WhaleWearables,45,611,Lifestyle/Home,2,1.0,1.0,1,Young,Belagavi,Karnataka,,,,,,30.0,3.0,1000.0,1,1.0,30.0,3.0,,,1000.0,2.0,,,,15.0,1.5,,,,,15.0,1.5,,,,,,,,,,,,,,1.0,1.0,,1.0,,1.0,,0.0,1,Mixed Team
+4,Zingavita,45,612,Medical/Health,2,2.0,0.0,0,Middle,Chandigarh,Punjab,860.0,190.0,68.0,,,100.0,1.25,8000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,,1.0,,100.0,0,Male Only
+4,DhaagaLife,45,613,Beauty/Fashion,3,0.0,3.0,0,Middle,Mumbai,Maharashtra,120.0,,,,,75.0,5.0,1500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,1.0,,1.0,,75.0,0,Female Only
+4,Tileskraft,46,614,Lifestyle/Home,1,0.0,1.0,0,Young,Borbi,Gujarat,58.0,,,,,60.0,12.0,500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,60.0,0,Female Only
+4,Krishnsakhi,46,615,Lifestyle/Home,2,1.0,1.0,0,Old,Mumbai,Maharashtra,80.0,10.0,,,,37.5,2.5,1500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,37.5,0,Mixed Team
+4,BoreCharger,46,616,Agriculture,2,2.0,0.0,0,Middle,Pune,Maharashtra,322.0,,,,,75.0,1.5,5000.0,1,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,75.0,1,Male Only
+4,SuperBolter,47,617,Lifestyle/Home,1,1.0,0.0,0,Middle,Bangalore,Karnataka,,,,,,75.0,0.5,15000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,75.0,0,Male Only
+4,HiveSchool,47,618,Children/Education,3,3.0,0.0,0,Young,"Delhi,Indore","Delhi,Madhya Pradesh",,,,,,60.0,5.0,1200.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,60.0,0,Male Only
+4,Tintbox,47,619,Lifestyle/Home,2,1.0,1.0,0,Middle,Ahmedabad,Gujarat,206.0,,,,,70.0,5.0,1400.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,70.0,0,Mixed Team
+4,EasyRugs,48,620,Lifestyle/Home,2,1.0,1.0,1,Middle,Delhi,Delhi,,8.0,,,,35.0,5.0,700.0,1,1.0,35.0,5.0,,,700.0,2.0,,,,17.5,2.5,,,,,17.5,2.5,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,0.0,1,Mixed Team
+4,StylesTry,48,621,Beauty/Fashion,2,2.0,0.0,0,Young,Delhi,Delhi,93.0,70.0,43.0,,,50.0,1.0,5000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,0,Male Only
+4,Quitci,48,622,Lifestyle/Home,2,2.0,0.0,0,Middle,Kolar,Karnataka,110.0,33.0,,,,50.0,2.0,2500.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,1.0,,,50.0,0,Male Only
+4,FitFeast,49,623,Food and Beverage,1,1.0,0.0,0,Young,Delhi,Delhi,140.0,,53.0,,,100.0,6.5,1538.461538,1,1.0,100.0,18.0,,,555.5555556,2.0,,,,,,,50.0,9.0,,,,,,,,,,,,,,50.0,9.0,,1.0,,1.0,1.0,,,,0.0,1,Male Only
+4,TheBearHouse,49,624,Beauty/Fashion,2,1.0,1.0,1,Middle,Bangalore,Karnataka,9650.0,,,,,300.0,1.0,30000.0,1,1.0,100.0,1.0,200.0,10.0,10000.0,1.0,100.0,1.0,200.0,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,200.0,1,Mixed Team
+4,UrbanAnimal,49,625,Animal/Pets,2,2.0,0.0,0,Young,Bangalore,Karnataka,,,,,,45.0,5.0,900.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,45.0,0,Male Only
+4,Nooky,50,626,Lifestyle/Home,2,1.0,1.0,1,Middle,Delhi,Delhi,,102.0,,,,60.0,1.0,6000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,1.0,1.0,,,60.0,0,Mixed Team
+4,Subculture,50,627,Beauty/Fashion,1,1.0,0.0,0,Young,Ara,Bihar,20.0,,,,80.0,50.0,7.0,714.2857143,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,50.0,0,Male Only
+4,Woodsmen,50,628,Liquor/Alcohol,1,1.0,0.0,0,Middle,Delhi,Delhi,,,46.0,,,150.0,0.5,30000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,1.0,,150.0,0,Male Only
+4,BhavisyaPlast,51,629,Green/CleanTech,1,0.0,1.0,0,Young,Kolkata,West Bengal,,,,,,50.0,1.5,3333.333333,1,1.0,200.0,10.0,,,2000.0,4.0,50.0,2.5,,,,,50.0,2.5,,50.0,2.5,,,,,,,,,,,50.0,2.5,,1.0,,1.0,1.0,,1.0,,-150.0,1,Female Only
+4,Ecoil,51,630,Green/CleanTech,2,1.0,1.0,1,Middle,Jaipur,Rajasthan,1700.0,,40.0,15.0,,100.0,1.25,8000.0,1,1.0,50.0,1.0,50.0,9.0,5000.0,2.0,,,,,,,,,,,,,,,,25.0,0.5,25.0,,,,25.0,0.5,25.0,1.0,,1.0,1.0,,1.0,,50.0,1,Mixed Team
+4,Rescript,51,631,Green/CleanTech,2,2.0,0.0,0,Middle,Bangalore,Karnataka,270.0,,,,,100.0,3.33,3003.003003,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,1.0,,100.0,0,Male Only
+4,TickleYourArt,52,632,Others,3,0.0,3.0,0,Young,Pune,Maharashtra,20.0,,,,,21.3,7.0,304.2857143,1,1.0,21.3,7.0,,,304.2857143,2.0,,,,,,,10.65,3.5,,10.65,3.5,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,0.0,1,Female Only
+4,Symbionic,52,633,Medical/Health,2,2.0,0.0,0,Middle,Chennai,Tamil Nadu,0.0,,,,,80.0,2.0,4000.0,1,1.0,40.0,1.0,40.0,10.0,4000.0,1.0,40.0,1.0,40.0,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,40.0,1,Male Only
+4,XLCinema,52,634,Entertainment,2,1.0,1.0,1,Middle,Delhi,Delhi,65.0,,,,,150.0,1.5,10000.0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,150.0,0,Mixed Team
